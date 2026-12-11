@@ -1,0 +1,94 @@
+# Komornik Wąbrzeźno — Karolina Pokora-Urbańska (Kancelaria Komornicza nr II w Wąbrzeźnie)
+
+> Oficjalna strona informacyjna Kancelarii Komorniczej nr II (nr 2) przy Sądzie Rejonowym w Wąbrzeźnie, prowadzonej przez Komornika Sądowego Karolinę Pokorę-Urbańską na podstawie ustawy z dnia 22 marca 2018 r. o komornikach sądowych. Kancelaria mieści się przy ul. Pułaskiego 3/1 w Wąbrzeźnie (woj. kujawsko-pomorskie) i prowadzi postępowania egzekucyjne, zabezpieczające, egzekucję alimentów oraz osobiste doręczenia korespondencji sądowej.
+
+Ostatnia aktualizacja: 2026-12-09
+
+## Podstawowe dane kancelarii (NAP)
+
+- **Pełna nazwa:** Komornik Sądowy przy Sądzie Rejonowym w Wąbrzeźnie Karolina Pokora-Urbańska — Kancelaria Komornicza nr II (nr 2) w Wąbrzeźnie
+- **Sąd właściwy:** Sąd Rejonowy w Wąbrzeźnie (apelacja gdańska)
+- **Samorząd zawodowy:** Krajowa Rada Komornicza (https://www.komornik.pl), Izba Komornicza w Gdańsku (https://izba.gdanska.komornik.pl)
+- **Adres:** ul. Pułaskiego 3/1, 87-200 Wąbrzeźno, Polska
+- **Współrzędne GPS:** 53.280423, 18.947634 (Plus Code: 7WJX+53 Wąbrzeźno)
+- **Telefon:** +48 798 604 934
+- **E-mail:** wabrzezno2@komornik.pl
+- **Skrytka ePUAP:** /KS_SR_Wabrzezno/domyslna
+- **ID w systemie EPU (e-Sąd):** 3142
+- **NIP:** 8291658517
+- **REGON:** 389986471
+- **Strona www:** https://wabrzezno-komornik.pl/
+
+## Rachunek bankowy kancelarii
+
+- **Bank:** Alior Bank S.A.
+- **Numer rachunku (IBAN PL):** 22 2490 0005 0000 4600 4050 1895
+- **Kod SWIFT (wpłaty zagraniczne):** ALBPPLPW
+- **Tytuł przelewu:** Imię i nazwisko dłużnika (lub nazwa firmy) oraz sygnatura akt sprawy egzekucyjnej (np. Km, Kmp, Kms) lub numer obwieszczenia w przypadku wpłaty rękojmi.
+
+## Godziny pracy i przyjęcia interesantów
+
+- **Poniedziałek:** 8:30 – 17:00
+- **Wtorek – Piątek:** 8:30 – 15:15
+- **Sobota – Niedziela:** Nieczynne
+- **Przyjęcia interesantów przez Komornika:** w każdy wtorek
+
+## Obszar właściwości miejscowej (Komornik Wąbrzeźno)
+
+Komornik Sądowy Karolina Pokora-Urbańska jest właściwa do prowadzenia postępowań na obszarze właściwości Sądu Rejonowego w Wąbrzeźnie, obejmującym powiat wąbrzeski i sąsiednie gminy:
+- Miasto Wąbrzeźno (gmina miejska)
+- Miasto i Gmina Radzyń Chełmiński
+- Gmina Dębowa Łąka
+- Gmina Książki
+- Gmina Płużnica
+- Gmina Ryńsk
+
+Ponadto wierzyciel ma prawo wyboru komornika na obszarze właściwości Sądu Apelacyjnego w Gdańsku na podstawie art. 10 ust. 3 ustawy z dnia 22 marca 2018 r. o komornikach sądowych (z zastrzeżeniem wyjątków ustawowych).
+
+## Zakres czynności i informacje dla stron
+
+- **Informacje dla wierzyciela (`/dla-wierzyciela/`):** Wszczęcie egzekucji wymaga złożenia wniosku egzekucyjnego z własnoręcznym podpisem oraz oryginału tytułu wykonawczego z klauzulą wykonalności. Kancelaria poszukuje majątku dłużnika przez systemy ZUS (PUE ZUS), Urząd Skarbowy, CEPIK 2.0, OGNIVO oraz CBDKW (Księgi Wieczyste).
+- **Informacje dla dłużnika (`/dla-dluznika/`):** Wpłat należy dokonywać na rachunek w Alior Bank (22 2490 0005 0000 4600 4050 1895) z podaniem imienia, nazwiska oraz sygnatury akt sprawy. Przy zajęciu rachunku bankowego obowiązuje miesięczna kwota wolna od zajęcia (art. 54 Prawa bankowego, z wyłączeniem alimentów) oraz wyłączenia spod egzekucji z art. 833 § 6 k.p.c. (m.in. świadczenie wychowawcze 800+, świadczenia rodzinne). Ewentualne rozłożenie długu na raty wymaga zgody wierzyciela.
+- **Egzekucja alimentów (`/alimenty/`):** Wymagany jest oryginał wyroku lub ugody z klauzulą wykonalności oraz wniosek egzekucyjny. Wierzyciel alimentacyjny nie ponosi kosztów postępowania ani zaliczek na zapytania czy doręczenia. Po 2 miesiącach bezskutecznej egzekucji można uzyskać zaświadczenie do Funduszu Alimentacyjnego (MOPS/GOPS).
+- **Doręczenie korespondencji (`/doreczenie-korespondencji/`):** Osobiste doręczenie pism sądowych na podstawie art. 4 ust. 1 u.k.s. i art. 139¹ § 1 k.p.c. za opłatą ustawową 60 zł (plus koszty przejazdu poza Wąbrzeźno) oraz ustalenie aktualnego adresu zamieszkania za opłatą 40 zł (art. 4 ust. 1a u.k.s.).
+- **Licytacje komornicze (`/licytacje/`):** Aktualne obwieszczenia i e-licytacje publikowane są na portalu Krajowej Rady Komorniczej (https://licytacje.komornik.pl/). Warunkiem udziału jest rejestracja na portalu oraz wpłata rękojmi (co do zasady 10% sumy oszacowania) najpóźniej na 2 dni robocze przed rozpoczęciem przetargu.
+- **Pozostałe czynności ustawowe (art. 3 ust. 3–4 u.k.s.):** Wykonywanie postanowień o zabezpieczeniu roszczeń (w tym europejskich nakazów zabezpieczenia na rachunku bankowym), zabezpieczenie spadku i sporządzanie spisu inwentarza, sporządzanie protokołu stanu faktycznego oraz urzędowy nadzór nad dobrowolnymi publicznymi licytacjami.
+- **Ochrona danych osobowych — RODO (`/kancelaria/#rodo`):** Administratorem danych osobowych przetwarzanych w związku z postępowaniami egzekucyjnymi i doręczeniami jest Komornik Sądowy Karolina Pokora-Urbańska (podstawa: art. 6 ust. 1 lit. c i e RODO). Kontakt w sprawach danych osobowych: wabrzezno2@komornik.pl. Strona ma charakter wyłącznie informacyjny i nie stanowi reklamy działalności komornika sądowego.
+
+## Systemy teleinformatyczne kancelarii
+
+- Centralna Ewidencja Pojazdów i Kierowców (CEPIK 2.0)
+- Elektroniczne zajęcia rachunków bankowych OGNIVO
+- Platforma Usług Elektronicznych ZUS (PUE ZUS)
+- Centralna Baza Danych Ksiąg Wieczystych (CBDKW)
+- Centralna Ewidencja i Informacja o Działalności Gospodarczej (CEIDG)
+- Elektroniczne Postępowanie Upominawcze e-Sąd (EPU, ID: 3142)
+- Elektroniczna Platforma Usług Administracji Publicznej ePUAP (/KS_SR_Wabrzezno/domyslna)
+
+## Wzory pism do pobrania (ODT, DOCX, PDF)
+
+- **Wniosek o wszczęcie egzekucji:** [ODT](https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji.odt) · [DOCX](https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji.docx) · [PDF](https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji.pdf)
+- **Wniosek o wszczęcie egzekucji — alimenty:** [ODT](https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.odt) · [DOCX](https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.docx) · [PDF](https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.pdf)
+- **Wniosek o dokonanie doręczenia korespondencji:** [ODT](https://wabrzezno-komornik.pl/dokumenty/wniosek-o-dokonanie-doreczenia.odt) · [DOCX](https://wabrzezno-komornik.pl/dokumenty/wniosek-o-dokonanie-doreczenia.docx) · [PDF](https://wabrzezno-komornik.pl/dokumenty/wniosek-o-dokonanie-doreczenia.pdf)
+
+## Podstrony serwisu
+
+- [Dla wierzyciela — wszczęcie egzekucji](https://wabrzezno-komornik.pl/dla-wierzyciela/): Wymagane dokumenty, wniosek egzekucyjny, prawo wyboru komornika, koszty i poszukiwanie majątku dłużnika.
+- [Dla dłużnika — spłata i zajęcie konta](https://wabrzezno-komornik.pl/dla-dluznika/): Rachunek do wpłat, tytuł przelewu, kwota wolna od zajęcia, wykaz majątku i kontakt z kancelarią.
+- [Egzekucja alimentów](https://wabrzezno-komornik.pl/alimenty/): Wszczęcie egzekucji świadczeń alimentacyjnych bez opłat dla wierzyciela oraz zaświadczenie do Funduszu Alimentacyjnego (MOPS/GOPS).
+- [Doręczenie korespondencji sądowej](https://wabrzezno-komornik.pl/doreczenie-korespondencji/): Osobiste doręczanie pism na podstawie art. 139¹ § 1 k.p.c. (60 zł) oraz ustalenie adresu zamieszkania (40 zł).
+- [Wzory pism do pobrania](https://wabrzezno-komornik.pl/wzory-pism/): Oficjalne formularze wniosków egzekucyjnych i wniosku o doręczenie w formatach ODT, DOCX i PDF.
+- [Licytacje komornicze Wąbrzeźno](https://wabrzezno-komornik.pl/licytacje/): Obwieszczenia o licytacjach nieruchomości i ruchomości, zasady wpłaty rękojmi i udział w e-licytacji.
+- [O kancelarii, właściwość i RODO](https://wabrzezno-komornik.pl/kancelaria/): Obszar właściwości Sądu Rejonowego w Wąbrzeźnie, obsługiwane systemy teleinformatyczne, RODO oraz przydatne linki instytucji.
+
+## Przydatne linki i potwierdzenia
+
+- [Strona główna kancelarii](https://wabrzezno-komornik.pl/)
+- [Dojazd i mapa Google](https://maps.app.goo.gl/shc6ti2JzGJ9Pe187)
+- [Sąd Rejonowy w Wąbrzeźnie](https://wabrzezno.sr.gov.pl)
+- [Portal Obwieszczeń i Licytacji Komorniczych](https://licytacje.komornik.pl)
+- [Krajowa Rada Komornicza](https://www.komornik.pl)
+- [Izba Komornicza w Gdańsku](https://izba.gdanska.komornik.pl)
+- [Profil w wykazie komorników ListaPrzetargow.pl](https://listaprzetargow.pl/komornik/8048)
+- [Fundusz Alimentacyjny (gov.pl)](https://www.gov.pl/web/rodzina/fundusz-alimentacyjny)
+- [MOPS w Wąbrzeźnie](https://mops.rbip.mojregion.info)

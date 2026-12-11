@@ -1,0 +1,8 @@
+# Przekierowania 301 ze starych adresów WordPress (wabrzezno-komornik.pl)
+https://www.wabrzezno-komornik.pl/* https://wabrzezno-komornik.pl/:splat 301
+/kontakt /#kontakt 301
+/dane-kontaktowe /#kontakt 301
+/nr-konta-bankowego-kancelarii /#rachunek 301
+/godziny-pracy /#godziny 301
+/przydatne-linki /kancelaria/#przydatne-linki 301
+/komornik-sadowy-wabrzezno-karolina-pokora-urbanska / 301
