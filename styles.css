@@ -1993,9 +1993,10 @@ html:has(dialog[open]) {
   }
 }
 
-/* Keep the homepage column flush on phones, including landscape. */
+/* Keep the column flush on phones, including landscape. */
 @media (max-width: 640px), (hover: none) and (pointer: coarse) {
-  .hero__column-wrap {
+  .hero__column-wrap,
+  .page-hero__column {
     right: 0;
   }
 }
@@ -2138,7 +2139,6 @@ html:has(dialog[open]) {
   }
 
   .page-hero__column {
-    right: var(--gutter);
     height: 100%;
     width: 88px;
   }
@@ -2529,3 +2529,16 @@ html:has(dialog[open]) {
   .plinth-col__body, .plinth-footer { overflow-wrap: anywhere; }
 }
 @media print { .jump-doc { display: none; } }
+
+.sources { padding-block: 1.4rem; font-size: .9rem; color: var(--ink-secondary); }
+.sources p, .town-search p { margin: .45rem 0; }
+.sources a, .town-search a, .auction-guide a { color: var(--ink-primary); text-underline-offset: .2em; text-decoration: underline; }
+.town-search, .auction-guide { margin: 1.25rem 0; }
+.town-search label { display: block; font-weight: 600; }
+.town-search input { font: inherit; font-size: 1rem; color: var(--ink-primary); background: white; width: min(100%,32rem); margin-block: .5rem; border: 1px solid #687481; border-radius: 8px; padding: .8rem; }
+.town-search .town-results { display: block; margin-top: .25rem; }
+.town-search .town-results:empty { display: none; }
+.town-search .town-results ul { padding-left: 1.25rem; }
+.auction-guide h2 { font-size: 1.6rem; }
+.auction-guide p { margin-block: .6rem; }
+@media print { .town-search { display:none; } }

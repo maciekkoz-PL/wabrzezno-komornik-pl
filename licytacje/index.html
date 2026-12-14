@@ -34,7 +34,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=25">
+  <link rel="stylesheet" href="../styles.css?v=27">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -53,7 +53,14 @@
       },
       "about": {
         "@id": "https://wabrzezno-komornik.pl/#kancelaria"
-      }
+      },
+      "dateModified": "2026-12-14",
+      "publisher": {
+        "@id": "https://wabrzezno-komornik.pl/#kancelaria"
+      },
+      "citation": [
+        "https://eli.gov.pl/eli/DU/1964/296/ogl"
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -98,6 +105,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Licytantowi, którego oferta nie zostanie wybrana (brak przybicia), wpłacona rękojmia podlega niezwłocznemu zwrotowi na wskazany rachunek. Rękojmię zwycięzcy zalicza się na poczet ceny nabycia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy wystarczy zlecić przelew rękojmi w ostatnim dniu terminu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Przy e-licytacji liczy się uznanie rachunku komornika. Przelew zlecony w ostatnim dniu może dotrzeć po terminie. Sprawdź wymaganą kwotę, datę i sposób płatności w konkretnym obwieszczeniu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gdzie sprawdzić miejsce i termin oględzin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Otwórz obwieszczenie dotyczące wybranego przedmiotu. Sprawdź opis, miejsce i warunki oględzin oraz ewentualne komunikaty o zmianie terminu lub odwołaniu licytacji."
           }
         }
       ]
@@ -206,7 +229,14 @@
 
     <section class="section page-content" aria-label="Licytacje komornicze">
       <div class="container">
-        <div class="auction-band" >
+        <div class="auction-guide">
+          <h2>Jak znaleźć licytacje w Wąbrzeźnie i okolicy?</h2>
+          <p>Wybierz rodzaj przedmiotu w portalu Krajowej Rady Komorniczej. Oba wykazy obejmują całą Polskę. Zawęź wyniki do województwa kujawsko-pomorskiego i sprawdź miejscowość podaną w ogłoszeniu.</p>
+          <p><a href="https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=REAL_ESTATE">Nieruchomości</a> — przy działkach, domach i lokalach sprawdź położenie, opis, sumę oszacowania oraz termin oględzin.</p>
+          <p><a href="https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=MOVABLE">Ruchomości</a> — przy pojazdach i sprzęcie zwróć uwagę na miejsce oględzin, stan przedmiotu i zasady odbioru.</p>
+          <p>Jeśli szukasz ogłoszeń tej kancelarii, w obwieszczeniu sprawdź nazwisko komornika (Karolina Pokora-Urbańska), numer kancelarii (II) i sygnaturę. Miejsce położenia przedmiotu może różnić się od siedziby kancelarii.</p>
+        </div>
+        <div class="auction-band">
           <div>
             <h2>Portal obwieszczeń Krajowej Rady Komorniczej</h2>
             <p>
@@ -311,10 +341,22 @@
                 Licytantowi, którego oferta nie zostanie wybrana (brak przybicia), wpłacona rękojmia podlega niezwłocznemu zwrotowi na wskazany rachunek. Rękojmię zwycięzcy zalicza się na poczet ceny nabycia.
               </div>
             </details>
+            <details class="faq-item">
+              <summary class="faq-item__summary"><span>Czy wystarczy zlecić przelew rękojmi w ostatnim dniu terminu?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
+              <div class="faq-item__body">Przy e-licytacji liczy się uznanie rachunku komornika. Przelew zlecony w ostatnim dniu może dotrzeć po terminie. Sprawdź wymaganą kwotę, datę i sposób płatności w konkretnym obwieszczeniu.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__summary"><span>Gdzie sprawdzić miejsce i termin oględzin?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
+              <div class="faq-item__body">Otwórz obwieszczenie dotyczące wybranego przedmiotu. Sprawdź opis, miejsce i warunki oględzin oraz ewentualne komunikaty o zmianie terminu lub odwołaniu licytacji.</div>
+            </details>
           </div>
         </div>
       </div>
     </section>
+    <div class="container sources">
+      <p><strong>Źródła prawne</strong> · <a href="https://eli.gov.pl/eli/DU/1964/296/ogl">Kodeks postępowania cywilnego</a></p>
+      <p>Aktualizacja informacji i odnośników <time datetime="2026-12-14">14 grudnia 2026 r.</time></p>
+    </div>
     <section class="help-band" aria-labelledby="help-heading">
       <div class="container help-band__inner">
         <div>
@@ -381,6 +423,6 @@
   <!-- Accessible live region for clipboard copy confirmation -->
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=25" defer></script>
+  <script src="../app.js?v=27" defer></script>
 </body>
 </html>

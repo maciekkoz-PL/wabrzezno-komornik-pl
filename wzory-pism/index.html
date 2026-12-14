@@ -34,7 +34,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=25">
+  <link rel="stylesheet" href="../styles.css?v=27">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -53,7 +53,15 @@
       },
       "about": {
         "@id": "https://wabrzezno-komornik.pl/#kancelaria"
-      }
+      },
+      "dateModified": "2026-12-14",
+      "publisher": {
+        "@id": "https://wabrzezno-komornik.pl/#kancelaria"
+      },
+      "citation": [
+        "https://eli.gov.pl/eli/DU/1964/296/ogl",
+        "https://eli.gov.pl/eli/DU/2018/771/ogl"
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -87,7 +95,24 @@
               "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
               "application/pdf"
             ],
-            "url": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji.odt"
+            "url": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji.odt",
+            "encoding": [
+              {
+                "@type": "MediaObject",
+                "contentUrl": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji.pdf",
+                "encodingFormat": "application/pdf"
+              },
+              {
+                "@type": "MediaObject",
+                "contentUrl": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji.odt",
+                "encodingFormat": "application/vnd.oasis.opendocument.text"
+              },
+              {
+                "@type": "MediaObject",
+                "contentUrl": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji.docx",
+                "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+              }
+            ]
           }
         },
         {
@@ -101,7 +126,24 @@
               "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
               "application/pdf"
             ],
-            "url": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.odt"
+            "url": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.odt",
+            "encoding": [
+              {
+                "@type": "MediaObject",
+                "contentUrl": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.pdf",
+                "encodingFormat": "application/pdf"
+              },
+              {
+                "@type": "MediaObject",
+                "contentUrl": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.odt",
+                "encodingFormat": "application/vnd.oasis.opendocument.text"
+              },
+              {
+                "@type": "MediaObject",
+                "contentUrl": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.docx",
+                "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+              }
+            ]
           }
         },
         {
@@ -115,7 +157,24 @@
               "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
               "application/pdf"
             ],
-            "url": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-dokonanie-doreczenia.odt"
+            "url": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-dokonanie-doreczenia.odt",
+            "encoding": [
+              {
+                "@type": "MediaObject",
+                "contentUrl": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-dokonanie-doreczenia.pdf",
+                "encodingFormat": "application/pdf"
+              },
+              {
+                "@type": "MediaObject",
+                "contentUrl": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-dokonanie-doreczenia.odt",
+                "encodingFormat": "application/vnd.oasis.opendocument.text"
+              },
+              {
+                "@type": "MediaObject",
+                "contentUrl": "https://wabrzezno-komornik.pl/dokumenty/wniosek-o-dokonanie-doreczenia.docx",
+                "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+              }
+            ]
           }
         }
       ]
@@ -279,6 +338,10 @@
       </div>
     </section>
 
+    <div class="container sources">
+      <p><strong>Źródła prawne</strong> · <a href="https://eli.gov.pl/eli/DU/1964/296/ogl">Kodeks postępowania cywilnego</a> · <a href="https://eli.gov.pl/eli/DU/2018/771/ogl">Ustawa o komornikach sądowych</a></p>
+      <p>Aktualizacja informacji i odnośników <time datetime="2026-12-14">14 grudnia 2026 r.</time></p>
+    </div>
     <section class="help-band" aria-labelledby="help-heading">
       <div class="container help-band__inner">
         <div>
@@ -345,6 +408,6 @@
   <!-- Accessible live region for clipboard copy confirmation -->
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=25" defer></script>
+  <script src="../app.js?v=27" defer></script>
 </body>
 </html>

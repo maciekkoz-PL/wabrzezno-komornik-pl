@@ -379,3 +379,36 @@
     initFaqToggle();
   });
 })();
+
+// Search the published list locally. No address or search term leaves the page.
+(() => {
+  const box = document.getElementById('town-search');
+  if (!box) return;
+  const input = box.querySelector('input');
+  const output = box.querySelector('.town-results');
+  const normalize = s => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replaceAll('ł','l').replace(/[-\s]+/g,' ').trim();
+  const towns = [['Wąbrzeźno', 'Miasto Wąbrzeźno']];
+  for (const row of document.querySelectorAll('#wykaz-miejscowosci details')) {
+    const district = row.querySelector('summary').textContent.trim();
+    const names = row.querySelector('.faq-item__body').textContent.trim().replace(/\.$/,'');
+    for (const name of names.split(',')) towns.push([name.trim(), district]);
+  }
+  input.addEventListener('input', () => {
+    const query = normalize(input.value);
+    output.replaceChildren();
+    if (!query) return;
+    const matches = towns.filter(([town]) => normalize(town).includes(query));
+    if (!matches.length) {
+      output.textContent = 'Brak miejscowości w wykazie. Sprawdź pisownię lub skontaktuj się z kancelarią, aby ustalić właściwość.';
+      return;
+    }
+    const list = document.createElement('ul');
+    for (const [town, district] of matches) {
+      const item = document.createElement('li');
+      item.textContent = town + ' — ' + district;
+      list.append(item);
+    }
+    output.append(list);
+  });
+  box.hidden = false;
+})();

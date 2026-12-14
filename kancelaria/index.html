@@ -34,7 +34,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=25">
+  <link rel="stylesheet" href="../styles.css?v=27">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -53,7 +53,14 @@
       },
       "about": {
         "@id": "https://wabrzezno-komornik.pl/#kancelaria"
-      }
+      },
+      "dateModified": "2026-12-14",
+      "publisher": {
+        "@id": "https://wabrzezno-komornik.pl/#kancelaria"
+      },
+      "citation": [
+        "https://eli.gov.pl/eli/DU/2018/771/ogl"
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -270,6 +277,13 @@
             <p class="section__subtitle">Obszar właściwości Sądu Rejonowego w&nbsp;Wąbrzeźnie obejmuje <strong>Miasto Wąbrzeźno</strong> oraz poniższe gminy i&nbsp;miejscowości.</p>
           </div>
         </div>
+        <div class="town-search" id="town-search" hidden>
+          <label for="town">Wyszukaj miejscowość w rewirze</label>
+          <input id="town" type="search" autocomplete="off" spellcheck="false" placeholder="Np. Ryńsk lub Radzyń Chełmiński" aria-describedby="town-help">
+          <p id="town-help">Wpisz nazwę lub jej fragment, również bez polskich znaków. Wyszukiwanie odbywa się na Twoim urządzeniu.</p>
+          <div class="town-results" role="status" aria-live="polite"></div>
+        </div>
+        <p class="related-links">Sprawdzenie miejscowości to pierwszy krok. Właściwość zależy też od rodzaju sprawy. <a href="../dla-wierzyciela/#wybor">Wybór komornika</a> · <a href="../doreczenie-korespondencji/">Doręczenie pism</a> · <a href="../wzory-pism/">Wnioski</a></p>
         <div class="faq-grid">
             <details class="faq-item">
               <summary class="faq-item__summary">
@@ -343,7 +357,7 @@
             <strong>Prawa osób:</strong> Każdej osobie przysługuje prawo dostępu do danych, ich sprostowania oraz ograniczenia przetwarzania w&nbsp;zakresie dopuszczonym przepisami k.p.c., a&nbsp;także prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych.
           </p>
           <p>
-            <strong>Pliki cookies i&nbsp;zasoby zewnętrzne:</strong> Strona internetowa nie zapisuje własnych plików cookies śledzących, analitycznych ani reklamowych. Czcionki są przechowywane na serwerze strony. Osadzona mapa dojazdu jest pobierana z Google Maps.
+            <strong>Pliki cookies i&nbsp;zasoby zewnętrzne:</strong> Strona internetowa nie zapisuje własnych plików cookies śledzących, analitycznych ani reklamowych. Do zbiorczych pomiarów odwiedzin, źródeł ruchu i wydajności korzystamy z <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>. Wyszukiwarka miejscowości działa lokalnie. Czcionki są przechowywane na serwerze strony. Osadzona mapa dojazdu jest pobierana z Google Maps.
           </p>
         </div>
       </div>
@@ -359,7 +373,7 @@
           </div>
         </div>
         <ul class="topic-index">
-          <li><a class="topic-link" href="https://wabrzezno.sr.gov.pl" target="_blank" rel="noopener noreferrer">
+          <li><a class="topic-link" href="https://wabrzezno.sr.gov.pl/komornicy,m,m2,3,26" target="_blank" rel="noopener noreferrer">
             <span class="topic-link__text"><span class="topic-link__title">Sąd Rejonowy w&nbsp;Wąbrzeźnie</span><span class="topic-link__desc">Sąd, przy którym działa kancelaria</span></span>
             <span class="sr-only"> (otwiera się w&nbsp;nowej karcie)</span>
             <svg class="topic-link__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
@@ -392,6 +406,10 @@
         </ul>
       </div>
     </section>
+    <div class="container sources">
+      <p><strong>Źródła prawne</strong> · <a href="https://eli.gov.pl/eli/DU/2018/771/ogl">Ustawa o komornikach sądowych</a></p>
+      <p>Aktualizacja informacji i odnośników <time datetime="2026-12-14">14 grudnia 2026 r.</time></p>
+    </div>
     <section class="help-band" aria-labelledby="help-heading">
       <div class="container help-band__inner">
         <div>
@@ -458,6 +476,6 @@
   <!-- Accessible live region for clipboard copy confirmation -->
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=25" defer></script>
+  <script src="../app.js?v=27" defer></script>
 </body>
 </html>

@@ -34,7 +34,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="./assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="./styles.css?v=26">
+  <link rel="stylesheet" href="./styles.css?v=27">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -104,9 +104,6 @@
           "url": "https://izba.gdanska.komornik.pl"
         }
       ],
-      "sameAs": [
-        "https://listaprzetargow.pl/komornik/8048"
-      ],
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
@@ -158,7 +155,12 @@
         "Doręczanie korespondencji sądowej art. 139(1) k.p.c.",
         "Licytacje komornicze nieruchomości i ruchomości",
         "Poszukiwanie majątku dłużnika OGNIVO CEPIK CBDKW"
-      ]
+      ],
+      "subjectOf": {
+        "@type": "WebPage",
+        "name": "Wykaz komorników Sądu Rejonowego w Wąbrzeźnie",
+        "url": "https://wabrzezno.sr.gov.pl/komornicy,m,m2,3,26"
+      }
     },
     {
       "@type": "Person",
@@ -204,7 +206,7 @@
           "name": "Jaki obszar obejmuje właściwość Komornika w Wąbrzeźnie?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kancelaria Komornicza nr II prowadzi postępowania na obszarze Sądu Rejonowego w Wąbrzeźnie: Miasto Wąbrzeźno, Miasto i Gmina Radzyń Chełmiński oraz gminy Dębowa Łąka, Książki, Płużnica i Ryńsk. W sprawach objętych prawem wyboru wierzyciel może wybrać komornika w granicach właściwej apelacji (art. 10 ust. 1 ustawy o komornikach sądowych). Zasady wyboru · Wykaz miejscowości."
+            "text": "Kancelaria Komornicza nr II prowadzi postępowania na obszarze Sądu Rejonowego w Wąbrzeźnie: Miasto Wąbrzeźno, Miasto i Gmina Radzyń Chełmiński oraz gminy Dębowa Łąka, Książki, Płużnica i Ryńsk. W sprawach objętych prawem wyboru wierzyciel może wybrać komornika w granicach właściwej apelacji (art. 10 ust. 1 ustawy o komornikach sądowych). Zasady wyboru · Wyszukaj miejscowość."
           }
         },
         {
@@ -244,7 +246,7 @@
           "name": "Ile wynosi opłata za doręczenie korespondencji przez komornika?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Osobiste doręczenie pisma sądowego na zlecenie sądu lub wniosek powoda (art. 139(1) § 1 k.p.c.) podlega opłacie stałej 60 zł (plus ewentualne koszty przejazdu poza Wąbrzeźno). Ustalenie aktualnego adresu zamieszkania adresata kosztuje 40 zł. Zobacz zasady doręczeń."
+            "text": "Osobiste doręczenie pisma sądowego na zlecenie sądu lub wniosek powoda (art. 1391 § 1 k.p.c.) podlega opłacie stałej 60 zł (plus ewentualne koszty przejazdu poza Wąbrzeźno). Ustalenie aktualnego adresu zamieszkania adresata kosztuje 40 zł. Zobacz zasady doręczeń."
           }
         }
       ]
@@ -334,9 +336,9 @@
       <div class="hero__upper">
         <div class="container hero__upper-inner">
           <div class="hero__copy">
-            <h1 class="hero__title">
-              <span>Komornik Sądowy</span>
-              <span>Karolina Pokora-Urbańska</span>
+            <h1 class="hero__title" aria-label="Komornik Sądowy Karolina Pokora-Urbańska — Wąbrzeźno">
+              <span>Komornik Sądowy </span>
+              <span>Karolina Pokora-Urbańska </span>
               <span>— Wąbrzeźno</span>
             </h1>
             <p class="hero__office-sub">Kancelaria Komornicza nr&nbsp;II przy Sądzie Rejonowym w&nbsp;Wąbrzeźnie</p>
@@ -495,7 +497,7 @@
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
               </summary>
               <div class="faq-item__body">
-                Kancelaria Komornicza nr&nbsp;II prowadzi postępowania na obszarze Sądu Rejonowego w&nbsp;Wąbrzeźnie: Miasto Wąbrzeźno, Miasto i&nbsp;Gmina Radzyń Chełmiński oraz gminy Dębowa Łąka, Książki, Płużnica i&nbsp;Ryńsk. W sprawach objętych prawem wyboru wierzyciel może wybrać komornika w granicach właściwej apelacji (art. 10 ust. 1 ustawy o komornikach sądowych). <a href="./dla-wierzyciela/#wybor">Zasady wyboru</a> · <a href="./kancelaria/#wykaz-miejscowosci">Wykaz miejscowości</a>.
+                Kancelaria Komornicza nr&nbsp;II prowadzi postępowania na obszarze Sądu Rejonowego w&nbsp;Wąbrzeźnie: Miasto Wąbrzeźno, Miasto i&nbsp;Gmina Radzyń Chełmiński oraz gminy Dębowa Łąka, Książki, Płużnica i&nbsp;Ryńsk. W sprawach objętych prawem wyboru wierzyciel może wybrać komornika w granicach właściwej apelacji (art. 10 ust. 1 ustawy o komornikach sądowych). <a href="./dla-wierzyciela/#wybor">Zasady wyboru</a> · <a href="./kancelaria/#wykaz-miejscowosci">Wyszukaj miejscowość</a>.
               </div>
             </details>
             <details class="faq-item">
@@ -645,13 +647,13 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p class="site-footer__sig">Komornik Sądowy przy Sądzie Rejonowym w&nbsp;Wąbrzeźnie — Karolina Pokora-Urbańska (Kancelaria Komornicza nr&nbsp;II)&nbsp;·&nbsp;<a href="./kancelaria/#rodo">RODO</a></p>
+      <p class="site-footer__sig">Komornik Sądowy przy Sądzie Rejonowym w&nbsp;Wąbrzeźnie — Karolina Pokora-Urbańska (Kancelaria Komornicza nr&nbsp;II)&nbsp;·&nbsp;<a href="https://wabrzezno.sr.gov.pl/komornicy,m,m2,3,26">Wykaz komorników sądu</a> · <a href="./kancelaria/#rodo">RODO</a></p>
     </div>
   </footer>
 
   <!-- Accessible live region for clipboard copy confirmation -->
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="./app.js?v=25" defer></script>
+  <script src="./app.js?v=27" defer></script>
 </body>
 </html>

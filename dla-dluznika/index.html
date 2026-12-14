@@ -34,7 +34,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=25">
+  <link rel="stylesheet" href="../styles.css?v=27">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -53,7 +53,15 @@
       },
       "about": {
         "@id": "https://wabrzezno-komornik.pl/#kancelaria"
-      }
+      },
+      "dateModified": "2026-12-14",
+      "publisher": {
+        "@id": "https://wabrzezno-komornik.pl/#kancelaria"
+      },
+      "citation": [
+        "https://eli.gov.pl/eli/DU/1964/296/ogl",
+        "https://eli.gov.pl/eli/DU/1997/939/ogl"
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -113,7 +121,31 @@
           "name": "Jak ustalić aktualne saldo zadłużenia lub uzyskać zaświadczenie o spłacie?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dokładne saldo na dzień wpłaty najlepiej potwierdzić telefonicznie (+48 798 604 934), mailowo (wabrzezno2@komornik.pl) lub przez ePUAP (/KS_SR_Wabrzezno/domyslna), podając sygnaturę akt sprawy."
+            "text": "Dokładne saldo na dzień wpłaty najlepiej potwierdzić telefonicznie (+48 798 604 934), mailowo (wabrzezno2@komornik.pl) lub przez ePUAP (/KS_SR_Wabrzezno/domyslna), podając sygnaturę akt sprawy. Aby uzyskać zaświadczenie, złóż w kancelarii wniosek ze wskazaniem sygnatury i informacji, którą ma potwierdzać dokument."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Jak sprawdzić, który komornik zajął moje konto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sprawdź zawiadomienie o zajęciu. Jeśli go nie masz, poproś bank o nazwę organu, który przesłał zajęcie, oraz sygnaturę sprawy. Przy kilku zajęciach sprawdź każde z osobna."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co zrobić, jeśli zajęcie objęło środki z 800+?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Świadczenie wychowawcze jest wyłączone spod egzekucji (art. 833 § 6 k.p.c.). Zgłoś sprawę bankowi i komornikowi prowadzącemu postępowanie. Przygotuj sygnaturę oraz potwierdzenie wpływu z widocznym nadawcą i tytułem płatności."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co oznaczają skróty Km, Kmp i Kms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Km oznacza m.in. zwykłe sprawy egzekucyjne, Kmp dotyczy m.in. egzekucji alimentów, a Kms obejmuje m.in. egzekucję należności sądowych. W korespondencji przepisz całą sygnaturę z pisma, łącznie z numerem i rokiem."
           }
         }
       ]
@@ -357,12 +389,28 @@
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
               </summary>
               <div class="faq-item__body">
-                Dokładne saldo na dzień wpłaty najlepiej potwierdzić telefonicznie (<a class="tabular" href="tel:+48798604934">+48 798 604 934</a>), mailowo (<a href="mailto:wabrzezno2@komornik.pl">wabrzezno2@komornik.pl</a>) lub przez ePUAP (/KS_SR_Wabrzezno/domyslna), podając sygnaturę akt sprawy.
+                Dokładne saldo na dzień wpłaty najlepiej potwierdzić telefonicznie (<a class="tabular" href="tel:+48798604934">+48 798 604 934</a>), mailowo (<a href="mailto:wabrzezno2@komornik.pl">wabrzezno2@komornik.pl</a>) lub przez ePUAP (/KS_SR_Wabrzezno/domyslna), podając sygnaturę akt sprawy. Aby uzyskać zaświadczenie, złóż w kancelarii wniosek ze wskazaniem sygnatury i informacji, którą ma potwierdzać dokument.
               </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__summary"><span>Jak sprawdzić, który komornik zajął moje konto?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
+              <div class="faq-item__body">Sprawdź zawiadomienie o zajęciu. Jeśli go nie masz, poproś bank o nazwę organu, który przesłał zajęcie, oraz sygnaturę sprawy. Przy kilku zajęciach sprawdź każde z osobna.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__summary"><span>Co zrobić, jeśli zajęcie objęło środki z 800+?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
+              <div class="faq-item__body">Świadczenie wychowawcze jest wyłączone spod egzekucji (art. 833 § 6 k.p.c.). Zgłoś sprawę bankowi i komornikowi prowadzącemu postępowanie. Przygotuj sygnaturę oraz potwierdzenie wpływu z widocznym nadawcą i tytułem płatności.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__summary"><span>Co oznaczają skróty Km, Kmp i Kms?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
+              <div class="faq-item__body">Km oznacza m.in. zwykłe sprawy egzekucyjne, Kmp dotyczy m.in. egzekucji alimentów, a Kms obejmuje m.in. egzekucję należności sądowych. W korespondencji przepisz całą sygnaturę z pisma, łącznie z numerem i rokiem.</div>
             </details>
         </div>
       </div>
     </section>
+    <div class="container sources">
+      <p><strong>Źródła prawne</strong> · <a href="https://eli.gov.pl/eli/DU/1964/296/ogl">Kodeks postępowania cywilnego</a> · <a href="https://eli.gov.pl/eli/DU/1997/939/ogl">Prawo bankowe</a></p>
+      <p>Aktualizacja informacji i odnośników <time datetime="2026-12-14">14 grudnia 2026 r.</time></p>
+    </div>
     <section class="help-band" aria-labelledby="help-heading">
       <div class="container help-band__inner">
         <div>
@@ -429,6 +477,6 @@
   <!-- Accessible live region for clipboard copy confirmation -->
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=25" defer></script>
+  <script src="../app.js?v=27" defer></script>
 </body>
 </html>

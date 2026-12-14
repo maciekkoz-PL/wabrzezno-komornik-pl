@@ -2,7 +2,7 @@
 
 > Oficjalna strona informacyjna Kancelarii Komorniczej nr II (nr 2) przy Sądzie Rejonowym w Wąbrzeźnie, prowadzonej przez Komornika Sądowego Karolinę Pokorę-Urbańską na podstawie ustawy z dnia 22 marca 2018 r. o komornikach sądowych. Kancelaria mieści się przy ul. Pułaskiego 3/1 w Wąbrzeźnie (woj. kujawsko-pomorskie) i prowadzi postępowania egzekucyjne, zabezpieczające, egzekucję alimentów oraz osobiste doręczenia korespondencji sądowej.
 
-Ostatnia aktualizacja: 2026-12-09
+Ostatnia aktualizacja: 2026-12-14
 
 ## Podstawowe dane kancelarii (NAP)
 
@@ -34,6 +34,8 @@ Ostatnia aktualizacja: 2026-12-09
 - **Wtorek – Piątek:** 8:30 – 15:15
 - **Sobota – Niedziela:** Nieczynne
 - **Przyjęcia interesantów przez Komornika:** w każdy wtorek
+
+[Wyszukiwarka miejscowości w rewirze](https://wabrzezno-komornik.pl/kancelaria/#wykaz-miejscowosci)
 
 ## Obszar właściwości miejscowej (Komornik Wąbrzeźno)
 
@@ -94,3 +96,16 @@ Ponadto wierzyciel ma prawo wyboru komornika na obszarze właściwości Sądu Ap
 - [Profil w wykazie komorników ListaPrzetargow.pl](https://listaprzetargow.pl/komornik/8048)
 - [Fundusz Alimentacyjny (gov.pl)](https://www.gov.pl/web/rodzina/fundusz-alimentacyjny)
 - [MOPS w Wąbrzeźnie](https://mops.rbip.mojregion.info)
+
+## Źródła i dokumenty
+
+- [Wykaz komorników Sądu Rejonowego w Wąbrzeźnie](https://wabrzezno.sr.gov.pl/komornicy,m,m2,3,26)
+- [Nieruchomości w portalu KRK](https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=REAL_ESTATE)
+- [Ruchomości w portalu KRK](https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=MOVABLE)
+- Obie wyszukiwarki obejmują całą Polskę. Terminy i warunki wpłaty rękojmi należy sprawdzić w obwieszczeniu.
+- [Wnioski w formatach PDF, DOCX i ODT](https://wabrzezno-komornik.pl/wzory-pism/). PDF można wypełnić na urządzeniu, wydrukować i podpisać odręcznie.
+- [Kodeks postępowania cywilnego](https://eli.gov.pl/eli/DU/1964/296/ogl)
+- [Ustawa o komornikach sądowych](https://eli.gov.pl/eli/DU/2018/771/ogl)
+- [Ustawa o kosztach komorniczych](https://eli.gov.pl/eli/DU/2018/770/ogl)
+- [Prawo bankowe](https://eli.gov.pl/eli/DU/1997/939/ogl)
+- [Ustawa o pomocy osobom uprawnionym do alimentów](https://eli.gov.pl/eli/DU/2007/1378/ogl)
