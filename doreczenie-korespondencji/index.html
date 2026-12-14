@@ -33,11 +33,8 @@
   <meta name="ICBM" content="53.280423, 18.947634">
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=24">
+  <link rel="stylesheet" href="../styles.css?v=25">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -92,7 +89,7 @@
             "priceCurrency": "PLN",
             "itemOffered": {
               "@type": "Service",
-              "name": "Osobiste doręczenie korespondencji (art. 4 ust. 1 u.k.s.)"
+              "name": "Osobiste doręczenie korespondencji (art. 3 ust. 4 pkt 1 u.k.s.)"
             }
           },
           {
@@ -101,7 +98,7 @@
             "priceCurrency": "PLN",
             "itemOffered": {
               "@type": "Service",
-              "name": "Ustalenie aktualnego adresu zamieszkania adresata (art. 4 ust. 1a u.k.s.)"
+              "name": "Ustalenie aktualnego adresu zamieszkania adresata (art. 3 ust. 4 pkt 1a u.k.s.)"
             }
           }
         ]
@@ -228,6 +225,7 @@
           </nav>
           <h1 class="page-hero__title">Doręczenie korespondencji sądowej</h1>
           <p class="page-hero__lead">Osobiste doręczenie pism sądowych przez komornika (art.&nbsp;139<sup>1</sup>&nbsp;§&nbsp;1&nbsp;k.p.c.) oraz ustalenie aktualnego adresu adresata.</p>
+          <a class="jump-doc" href="#wniosek">Przejdź do wniosku ↓</a>
         </div>
         <div class="page-hero__column" aria-hidden="true">
           <picture>
@@ -245,10 +243,10 @@
             <div class="prose">
               <h2>Osobiste doręczanie korespondencji sądowej</h2>
               <p>
-                Zgodnie z&nbsp;art.&nbsp;4 ust.&nbsp;1 ustawy o&nbsp;komornikach sądowych komornik — na zlecenie sądu albo na wniosek powoda zobowiązanego przez sąd na podstawie art.&nbsp;139<sup>1</sup>&nbsp;§&nbsp;1&nbsp;k.p.c. — osobiście doręcza bezpośrednio adresatowi zawiadomienia sądowe, pisma procesowe oraz inne dokumenty sądowe za potwierdzeniem odbioru i&nbsp;oznaczeniem daty albo stwierdza, że adresat pod podanym adresem nie zamieszkuje.
+                Zgodnie z&nbsp;art. 3 ust. 4 pkt 1 ustawy o&nbsp;komornikach sądowych komornik — na zlecenie sądu albo na wniosek powoda zobowiązanego przez sąd na podstawie art.&nbsp;139<sup>1</sup>&nbsp;§&nbsp;1&nbsp;k.p.c. — osobiście doręcza bezpośrednio adresatowi zawiadomienia sądowe, pisma procesowe oraz inne dokumenty sądowe za potwierdzeniem odbioru i&nbsp;oznaczeniem daty albo stwierdza, że adresat pod podanym adresem nie zamieszkuje.
               </p>
               <p>
-                Ponadto, na podstawie art.&nbsp;4 ust.&nbsp;1a ustawy o&nbsp;komornikach sądowych, komornik podejmuje czynności zmierzające do ustalenia aktualnego adresu zamieszkania adresata. Formularz wniosku znajduje się na stronie <a href="../wzory-pism/">Wzory pism</a>.
+                Ponadto, na podstawie art. 3 ust. 4 pkt 1a ustawy o&nbsp;komornikach sądowych, komornik podejmuje czynności zmierzające do ustalenia aktualnego adresu zamieszkania adresata. Formularz wniosku znajduje się na stronie <a href="../wzory-pism/">Wzory pism</a>.
               </p>
 
               <h3>Co dołączyć do wniosku o&nbsp;doręczenie</h3>
@@ -284,7 +282,7 @@
                 </tbody>
               </table>
               <div class="inset-ledger__divider">
-                <span class="inset-list__term">Rachunek do wpłaty opłaty (Alior Bank S.A.)</span>
+                <span id="oplata" class="inset-list__term">Rachunek do wpłaty opłaty (Alior Bank S.A.)</span>
                 <div class="ledger-iban tabular" translate="no">22 2490 0005 0000 4600 4050 1895</div>
                 <span class="inset-list__desc">Kod SWIFT: <strong translate="no">ALBPPLPW</strong>. W&nbsp;tytule przelewu wpisz imię i&nbsp;nazwisko powoda oraz sygnaturę akt sądowych.</span>
                 <div class="ledger-actions">
@@ -302,12 +300,12 @@
               </div>
             </aside>
           </div>
-        <div class="doc-cta">
+        <div class="doc-cta" id="wniosek">
           <p class="doc-cta__text"><strong>Wniosek o&nbsp;dokonanie doręczenia</strong> Formularz wniosku o&nbsp;osobiste doręczenie pisma przez komornika.</p>
           <div class="doc-actions">
-            <a class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.odt" download="wniosek-o-dokonanie-doreczenia.odt"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz ODT</a>
-            <a class="btn btn--soft btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.docx" download="wniosek-o-dokonanie-doreczenia.docx"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>DOCX</a>
-            <a class="btn btn--soft btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.pdf" download="wniosek-o-dokonanie-doreczenia.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>PDF</a>
+            <a aria-label="Pobierz PDF — wniosek o doręczenie" class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.pdf?v=25" download="wniosek-o-dokonanie-doreczenia.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz PDF</a>
+            <a aria-label="DOCX — wniosek o doręczenie" class="btn btn--soft btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.docx" download="wniosek-o-dokonanie-doreczenia.docx"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>DOCX</a>
+            <a aria-label="ODT — wniosek o doręczenie" class="btn btn--soft btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.odt" download="wniosek-o-dokonanie-doreczenia.odt"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>ODT</a>
           </div>
         </div>
       </div>
@@ -419,6 +417,6 @@
   <!-- Accessible live region for clipboard copy confirmation -->
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=24" defer></script>
+  <script src="../app.js?v=25" defer></script>
 </body>
 </html>

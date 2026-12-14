@@ -24,7 +24,9 @@ Ostatnia aktualizacja: 2026-12-09
 - **Bank:** Alior Bank S.A.
 - **Numer rachunku (IBAN PL):** 22 2490 0005 0000 4600 4050 1895
 - **Kod SWIFT (wpłaty zagraniczne):** ALBPPLPW
-- **Tytuł przelewu:** Imię i nazwisko dłużnika (lub nazwa firmy) oraz sygnatura akt sprawy egzekucyjnej (np. Km, Kmp, Kms) lub numer obwieszczenia w przypadku wpłaty rękojmi.
+- **Spłata długu:** imię i nazwisko dłużnika (lub nazwa firmy) i sygnatura akt egzekucyjnych.
+- **Doręczenie:** imię i nazwisko powoda oraz sygnatura akt sądowych.
+- **Rękojmia:** imię i nazwisko lub nazwa licytanta, sygnatura akt i numer obwieszczenia. Sprawdź szczegóły w obwieszczeniu.
 
 ## Godziny pracy i przyjęcia interesantów
 
@@ -43,15 +45,15 @@ Komornik Sądowy Karolina Pokora-Urbańska jest właściwa do prowadzenia postę
 - Gmina Płużnica
 - Gmina Ryńsk
 
-Ponadto wierzyciel ma prawo wyboru komornika na obszarze właściwości Sądu Apelacyjnego w Gdańsku na podstawie art. 10 ust. 3 ustawy z dnia 22 marca 2018 r. o komornikach sądowych (z zastrzeżeniem wyjątków ustawowych).
+Ponadto wierzyciel ma prawo wyboru komornika na obszarze właściwości Sądu Apelacyjnego w Gdańsku na podstawie art. 10 ust. 1 i 3 ustawy z dnia 22 marca 2018 r. o komornikach sądowych (z zastrzeżeniem wyjątków ustawowych).
 
 ## Zakres czynności i informacje dla stron
 
 - **Informacje dla wierzyciela (`/dla-wierzyciela/`):** Wszczęcie egzekucji wymaga złożenia wniosku egzekucyjnego z własnoręcznym podpisem oraz oryginału tytułu wykonawczego z klauzulą wykonalności. Kancelaria poszukuje majątku dłużnika przez systemy ZUS (PUE ZUS), Urząd Skarbowy, CEPIK 2.0, OGNIVO oraz CBDKW (Księgi Wieczyste).
 - **Informacje dla dłużnika (`/dla-dluznika/`):** Wpłat należy dokonywać na rachunek w Alior Bank (22 2490 0005 0000 4600 4050 1895) z podaniem imienia, nazwiska oraz sygnatury akt sprawy. Przy zajęciu rachunku bankowego obowiązuje miesięczna kwota wolna od zajęcia (art. 54 Prawa bankowego, z wyłączeniem alimentów) oraz wyłączenia spod egzekucji z art. 833 § 6 k.p.c. (m.in. świadczenie wychowawcze 800+, świadczenia rodzinne). Ewentualne rozłożenie długu na raty wymaga zgody wierzyciela.
 - **Egzekucja alimentów (`/alimenty/`):** Wymagany jest oryginał wyroku lub ugody z klauzulą wykonalności oraz wniosek egzekucyjny. Wierzyciel alimentacyjny nie ponosi kosztów postępowania ani zaliczek na zapytania czy doręczenia. Po 2 miesiącach bezskutecznej egzekucji można uzyskać zaświadczenie do Funduszu Alimentacyjnego (MOPS/GOPS).
-- **Doręczenie korespondencji (`/doreczenie-korespondencji/`):** Osobiste doręczenie pism sądowych na podstawie art. 4 ust. 1 u.k.s. i art. 139¹ § 1 k.p.c. za opłatą ustawową 60 zł (plus koszty przejazdu poza Wąbrzeźno) oraz ustalenie aktualnego adresu zamieszkania za opłatą 40 zł (art. 4 ust. 1a u.k.s.).
-- **Licytacje komornicze (`/licytacje/`):** Aktualne obwieszczenia i e-licytacje publikowane są na portalu Krajowej Rady Komorniczej (https://licytacje.komornik.pl/). Warunkiem udziału jest rejestracja na portalu oraz wpłata rękojmi (co do zasady 10% sumy oszacowania) najpóźniej na 2 dni robocze przed rozpoczęciem przetargu.
+- **Doręczenie korespondencji (`/doreczenie-korespondencji/`):** Osobiste doręczenie pism sądowych na podstawie art. 3 ust. 4 pkt 1 u.k.s. i art. 139¹ § 1 k.p.c. za opłatą ustawową 60 zł (plus koszty przejazdu poza Wąbrzeźno) oraz ustalenie aktualnego adresu zamieszkania za opłatą 40 zł (art. 3 ust. 4 pkt 1a u.k.s.).
+- **Licytacje komornicze (`/licytacje/`):** Aktualne obwieszczenia i e-licytacje publikowane są na portalu Krajowej Rady Komorniczej (https://licytacje.komornik.pl/). Warunkiem udziału jest rejestracja na portalu oraz, jeśli jest wymagana, wpłata rękojmi (co do zasady 10% sumy oszacowania) najpóźniej na 2 dni robocze przed rozpoczęciem przetargu. Liczy się dzień uznania rachunku komornika.
 - **Pozostałe czynności ustawowe (art. 3 ust. 3–4 u.k.s.):** Wykonywanie postanowień o zabezpieczeniu roszczeń (w tym europejskich nakazów zabezpieczenia na rachunku bankowym), zabezpieczenie spadku i sporządzanie spisu inwentarza, sporządzanie protokołu stanu faktycznego oraz urzędowy nadzór nad dobrowolnymi publicznymi licytacjami.
 - **Ochrona danych osobowych — RODO (`/kancelaria/#rodo`):** Administratorem danych osobowych przetwarzanych w związku z postępowaniami egzekucyjnymi i doręczeniami jest Komornik Sądowy Karolina Pokora-Urbańska (podstawa: art. 6 ust. 1 lit. c i e RODO). Kontakt w sprawach danych osobowych: wabrzezno2@komornik.pl. Strona ma charakter wyłącznie informacyjny i nie stanowi reklamy działalności komornika sądowego.
 

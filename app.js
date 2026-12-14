@@ -355,6 +355,10 @@
       const next = grid.getAttribute('data-expanded') !== 'true';
       grid.setAttribute('data-expanded', String(next));
       btn.setAttribute('aria-expanded', String(next));
+      if (next) {
+        const firstNewQuestion = grid.querySelectorAll('.faq-item summary')[3];
+        firstNewQuestion?.focus();
+      }
       if (labelNode) {
         labelNode.textContent = next ? 'Pokaż mniej pytań' : collapsedLabel;
       }

@@ -33,11 +33,8 @@
   <meta name="ICBM" content="53.280423, 18.947634">
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=24">
+  <link rel="stylesheet" href="../styles.css?v=25">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -225,40 +222,9 @@
 
     <section class="section page-content" aria-label="Dla dłużnika">
       <div class="container">
-        <div class="panel-split">
-            <div class="prose">
-              <h2>Jak uregulować należność w&nbsp;sprawie egzekucyjnej</h2>
-              <p>
-                Wpłaty należności w&nbsp;prowadzonym postępowaniu egzekucyjnym należy kierować bezpośrednio na rachunek bankowy <strong>Kancelarii Komorniczej nr&nbsp;II w&nbsp;Wąbrzeźnie</strong> prowadzony w&nbsp;Alior Bank S.A.
-              </p>
-              <p>
-                W&nbsp;tytule przelewu należy obowiązkowo podać <strong>imię i&nbsp;nazwisko dłużnika</strong> (lub nazwę firmy) oraz <strong>sygnaturę akt sprawy</strong> (np.&nbsp;Km, Kmp lub Kms). Prawidłowy opis wpłaty pozwala na jej szybkie zaksięgowanie.
-              </p>
-
-              <h3>Zajęcie rachunku bankowego i&nbsp;kwota wolna</h3>
-              <p>
-                Zgodnie z&nbsp;art.&nbsp;54 ustawy Prawo bankowe środki znajdujące się na rachunku oszczędnościowym lub oszczędnościowo-rozliczeniowym jednej osoby są wolne od zajęcia w&nbsp;każdym miesiącu kalendarzowym do wysokości <strong>75% minimalnego wynagrodzenia za pracę</strong> (ograniczenie to nie obowiązuje przy egzekucji świadczeń alimentacyjnych).
-              </p>
-              <p>
-                Spod egzekucji wyłączone są również świadczenia wskazane w&nbsp;art.&nbsp;833 §&nbsp;6 k.p.c., w&nbsp;tym m.in. świadczenie wychowawcze (800+), świadczenia rodzinne, z&nbsp;pomocy społecznej oraz dodatki opiekuńcze. Jeżeli na konto wpłynęły środki wolne od egzekucji i&nbsp;zostały przekazane do kancelarii, prosimy o&nbsp;pilny kontakt z&nbsp;przedstawieniem potwierdzenia ich źródła.
-              </p>
-
-              <h3>Wykaz majątku, raty i&nbsp;kontakt z&nbsp;kancelarią</h3>
-              <p>
-                Na wezwanie komornika dłużnik jest obowiązany do złożenia wykazu majątku pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia (art.&nbsp;801<sup>1</sup>&nbsp;k.p.c.). Informacje o&nbsp;zmianie adresu zamieszkania należy niezwłocznie zgłosić kancelarii, aby uniknąć doręczenia korespondencji ze skutkiem na dotychczasowy adres.
-              </p>
-              <p>
-                Komornik nie decyduje samodzielnie o&nbsp;umorzeniu ani o&nbsp;rozłożeniu długu na raty — zawarcie ugody lub spłata ratalna wymaga zgody wierzyciela. W&nbsp;sprawie salda zadłużenia lub potwierdzenia spłaty można skontaktować się z&nbsp;kancelarią telefonicznie, mailowo lub podczas przyjęć interesantów w&nbsp;każdy wtorek.
-              </p>
-              <p>
-                Ze względu na ochronę danych osobowych (RODO) przy kontakcie telefonicznym i&nbsp;mailowym prosimy o&nbsp;podanie sygnatury akt sprawy — szczegółowe informacje o&nbsp;stanie postępowania udzielane są po weryfikacji tożsamości strony lub jej pełnomocnika.
-              </p>
-
-              <p class="related-links">Zobacz również: <a href="../dla-wierzyciela/">Informacje dla wierzyciela</a> · <a href="../kancelaria/#rodo">Klauzula informacyjna RODO</a> · <a href="../wzory-pism/">Wzory pism</a>.</p>
-            </div>
-
-            <aside class="inset-ledger" aria-label="Dane do wpłaty i kontaktu dla dłużnika">
-              <h3 class="inset-ledger__title">Dane do wpłaty i&nbsp;kontaktu</h3>
+        <div class="panel-split payment-panel">
+            <aside id="wplata" class="inset-ledger" aria-label="Dane do wpłaty i kontaktu dla dłużnika">
+              <h2 class="inset-ledger__title">Dane do wpłaty i&nbsp;kontaktu</h2>
               <ul class="inset-list">
                 <li class="inset-list__item">
                   <span class="inset-list__term">Rachunek kancelarii (Alior Bank S.A.)</span>
@@ -303,6 +269,38 @@
                 </li>
               </ul>
             </aside>
+            <div class="prose">
+              <h2>Jak uregulować należność w&nbsp;sprawie egzekucyjnej</h2>
+              <p>
+                Wpłaty należności w&nbsp;prowadzonym postępowaniu egzekucyjnym należy kierować bezpośrednio na rachunek bankowy <strong>Kancelarii Komorniczej nr&nbsp;II w&nbsp;Wąbrzeźnie</strong> prowadzony w&nbsp;Alior Bank S.A.
+              </p>
+              <p>
+                W&nbsp;tytule przelewu należy obowiązkowo podać <strong>imię i&nbsp;nazwisko dłużnika</strong> (lub nazwę firmy) oraz <strong>sygnaturę akt sprawy</strong> (np.&nbsp;Km, Kmp lub Kms). Prawidłowy opis wpłaty pozwala na jej szybkie zaksięgowanie.
+              </p>
+
+              <h3>Zajęcie rachunku bankowego i&nbsp;kwota wolna</h3>
+              <p>
+                Zgodnie z&nbsp;art.&nbsp;54 ustawy Prawo bankowe środki znajdujące się na rachunku oszczędnościowym lub oszczędnościowo-rozliczeniowym jednej osoby są wolne od zajęcia w&nbsp;każdym miesiącu kalendarzowym do wysokości <strong>75% minimalnego wynagrodzenia za pracę</strong> (ograniczenie to nie obowiązuje przy egzekucji świadczeń alimentacyjnych).
+              </p>
+              <p>
+                Spod egzekucji wyłączone są również świadczenia wskazane w&nbsp;art.&nbsp;833 §&nbsp;6 k.p.c., w&nbsp;tym m.in. świadczenie wychowawcze (800+), świadczenia rodzinne, z&nbsp;pomocy społecznej oraz dodatki opiekuńcze. Jeżeli na konto wpłynęły środki wolne od egzekucji i&nbsp;zostały przekazane do kancelarii, prosimy o&nbsp;pilny kontakt z&nbsp;przedstawieniem potwierdzenia ich źródła.
+              </p>
+
+              <h3>Wykaz majątku, raty i&nbsp;kontakt z&nbsp;kancelarią</h3>
+              <p>
+                Na wezwanie komornika dłużnik jest obowiązany do złożenia wykazu majątku pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia (art.&nbsp;801<sup>1</sup>&nbsp;k.p.c.). Informacje o&nbsp;zmianie adresu zamieszkania należy niezwłocznie zgłosić kancelarii, aby uniknąć doręczenia korespondencji ze skutkiem na dotychczasowy adres.
+              </p>
+              <p>
+                Komornik nie decyduje samodzielnie o&nbsp;umorzeniu ani o&nbsp;rozłożeniu długu na raty — zawarcie ugody lub spłata ratalna wymaga zgody wierzyciela. W&nbsp;sprawie salda zadłużenia lub potwierdzenia spłaty można skontaktować się z&nbsp;kancelarią telefonicznie, mailowo lub podczas przyjęć interesantów w&nbsp;każdy wtorek.
+              </p>
+              <p>
+                Ze względu na ochronę danych osobowych (RODO) przy kontakcie telefonicznym i&nbsp;mailowym prosimy o&nbsp;podanie sygnatury akt sprawy — szczegółowe informacje o&nbsp;stanie postępowania udzielane są po weryfikacji tożsamości strony lub jej pełnomocnika.
+              </p>
+
+              <p class="related-links">Zobacz również: <a href="../dla-wierzyciela/">Informacje dla wierzyciela</a> · <a href="../kancelaria/#rodo">Klauzula informacyjna RODO</a> · <a href="../wzory-pism/">Wzory pism</a>.</p>
+            </div>
+
+
           </div>
       </div>
     </section>
@@ -431,6 +429,6 @@
   <!-- Accessible live region for clipboard copy confirmation -->
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=24" defer></script>
+  <script src="../app.js?v=25" defer></script>
 </body>
 </html>

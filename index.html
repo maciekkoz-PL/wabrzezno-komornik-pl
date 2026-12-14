@@ -33,11 +33,8 @@
   <meta name="ICBM" content="53.280423, 18.947634">
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="./assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="./styles.css?v=24">
+  <link rel="stylesheet" href="./styles.css?v=25">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -207,7 +204,7 @@
           "name": "Jaki obszar obejmuje właściwość Komornika w Wąbrzeźnie?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kancelaria Komornicza nr II prowadzi postępowania na obszarze Sądu Rejonowego w Wąbrzeźnie: Miasto Wąbrzeźno, Miasto i Gmina Radzyń Chełmiński oraz gminy Dębowa Łąka, Książki, Płużnica i Ryńsk. Z prawa wyboru komornika można skorzystać na obszarze właściwości Sądu Apelacyjnego w Gdańsku (art. 10 ust. 3 u.k.s.). Zobacz wykaz miejscowości."
+            "text": "Kancelaria Komornicza nr II prowadzi postępowania na obszarze Sądu Rejonowego w Wąbrzeźnie: Miasto Wąbrzeźno, Miasto i Gmina Radzyń Chełmiński oraz gminy Dębowa Łąka, Książki, Płużnica i Ryńsk. W sprawach objętych prawem wyboru wierzyciel może wybrać komornika w granicach właściwej apelacji (art. 10 ust. 1 ustawy o komornikach sądowych). Zasady wyboru · Wykaz miejscowości."
           }
         },
         {
@@ -215,7 +212,7 @@
           "name": "Jak złożyć wniosek o wszczęcie egzekucji?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Należy pobrać formularz ze strony Wzory pism, uzupełnić dane wierzyciela, dłużnika i świadczenia, własnoręcznie podpisać i złożyć wraz z oryginałem tytułu wykonawczego osobiście przy ul. Pułaskiego 3/1 w Wąbrzeźnie lub listem poleconym. Tytuły elektroniczne z e-Sądu można kierować przez EPU (ID kancelarii: 3142), a pisma procesowe także przez ePUAP (/KS_SR_Wabrzezno/domyslna)."
+            "text": "Należy pobrać formularz ze strony Wzory pism, uzupełnić dane wierzyciela, dłużnika i świadczenia, własnoręcznie podpisać i złożyć wraz z oryginałem tytułu wykonawczego osobiście przy ul. Pułaskiego 3/1 w Wąbrzeźnie lub listem poleconym. Przy elektronicznym tytule wykonawczym z e-Sądu można złożyć wniosek w systemie EPU (ID kancelarii 3142). Skrytka ePUAP służy do kontaktu z kancelarią. Przed wysłaniem pisma procesowego sprawdź w pouczeniu, w jakiej formie można je skutecznie złożyć."
           }
         },
         {
@@ -231,7 +228,7 @@
           "name": "Na jaki rachunek wpłacić należność lub rękojmię?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Wpłaty należy kierować na rachunek w Alior Bank S.A.: 22 2490 0005 0000 4600 4050 1895 (SWIFT: ALBPPLPW). W tytule przelewu prosimy podać imię i nazwisko dłużnika (lub nazwę firmy) oraz sygnaturę akt sprawy (np. Km, Kmp, Kms) albo numer obwieszczenia w przypadku rękojmi."
+            "text": "Wpłaty należy kierować na rachunek w Alior Bank S.A.: 22 2490 0005 0000 4600 4050 1895 (SWIFT: ALBPPLPW). Przy spłacie długu podaj dane dłużnika i sygnaturę akt sprawy. Przy wpłacie rękojmi podaj dane licytanta, sygnaturę sprawy i numer obwieszczenia. Sprawdź warunki wpłaty w obwieszczeniu o licytacji."
           }
         },
         {
@@ -359,6 +356,11 @@
       </div>
 
       <!-- Full-width Midnight Navy Plinth: 3 Key Blocks Visible Immediately -->
+      <nav class="quick-links" aria-label="Najważniejsze skróty">
+        <a href="./wzory-pism/">Wzory pism</a>
+        <a href="#rachunek">Dane do wpłaty</a>
+        <a href="#godziny">Godziny i dojazd</a>
+      </nav>
       <aside class="hero__plinth" aria-label="Najważniejsze informacje kancelarii: dane kontaktowe, rachunek bankowy i godziny pracy">
         <div class="container plinth-grid">
           <!-- Column 1: Dane kontaktowe -->
@@ -399,7 +401,8 @@
                 <div class="plinth-iban-row">
                   <span class="plinth-iban tabular" translate="no">22 2490 0005 0000 4600 4050 1895</span>
                 </div>
-                <span class="plinth-note">W&nbsp;tytule wpłaty podaj imię i&nbsp;nazwisko dłużnika oraz sygnaturę akt sprawy.</span>
+                <span class="plinth-note">Tytuł przelewu zależy od celu wpłaty</span>
+                <span class="payment-links"><a href="./dla-dluznika/#wplata">Spłata długu</a> · <a href="./doreczenie-korespondencji/#oplata">Doręczenie</a> · <a href="./licytacje/#rekojmia-heading">Rękojmia</a></span>
               </div>
             </div>
             <div class="plinth-footer">
@@ -427,6 +430,7 @@
                   <dt>Wtorek – Piątek</dt>
                   <dd>8:30 – 15:15</dd>
                 </dl>
+                <a class="directions" href="#mapa">Zobacz mapę dojazdu</a>
               </div>
             </div>
             <div class="plinth-footer">
@@ -496,7 +500,7 @@
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
               </summary>
               <div class="faq-item__body">
-                Kancelaria Komornicza nr&nbsp;II prowadzi postępowania na obszarze Sądu Rejonowego w&nbsp;Wąbrzeźnie: Miasto Wąbrzeźno, Miasto i&nbsp;Gmina Radzyń Chełmiński oraz gminy Dębowa Łąka, Książki, Płużnica i&nbsp;Ryńsk. Z&nbsp;prawa wyboru komornika można skorzystać na obszarze właściwości Sądu Apelacyjnego w&nbsp;Gdańsku (art.&nbsp;10 ust.&nbsp;3 u.k.s.). <a href="./kancelaria/#wykaz-miejscowosci">Zobacz wykaz miejscowości</a>.
+                Kancelaria Komornicza nr&nbsp;II prowadzi postępowania na obszarze Sądu Rejonowego w&nbsp;Wąbrzeźnie: Miasto Wąbrzeźno, Miasto i&nbsp;Gmina Radzyń Chełmiński oraz gminy Dębowa Łąka, Książki, Płużnica i&nbsp;Ryńsk. W sprawach objętych prawem wyboru wierzyciel może wybrać komornika w granicach właściwej apelacji (art. 10 ust. 1 ustawy o komornikach sądowych). <a href="./dla-wierzyciela/#wybor">Zasady wyboru</a> · <a href="./kancelaria/#wykaz-miejscowosci">Wykaz miejscowości</a>.
               </div>
             </details>
             <details class="faq-item">
@@ -505,7 +509,7 @@
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
               </summary>
               <div class="faq-item__body">
-                Należy pobrać formularz ze strony <a href="./wzory-pism/">Wzory pism</a>, uzupełnić dane wierzyciela, dłużnika i&nbsp;świadczenia, własnoręcznie podpisać i&nbsp;złożyć wraz z&nbsp;oryginałem tytułu wykonawczego osobiście przy ul.&nbsp;Pułaskiego&nbsp;3/1 w&nbsp;Wąbrzeźnie lub listem poleconym. Tytuły elektroniczne z&nbsp;<span class="nowrap">e-Sądu</span> można kierować przez EPU (ID kancelarii: <strong class="tabular" translate="no">3142</strong>), a&nbsp;pisma procesowe także przez ePUAP (<span translate="no">/KS_SR_Wabrzezno/domyslna</span>).
+                Należy pobrać formularz ze strony <a href="./wzory-pism/">Wzory pism</a>, uzupełnić dane wierzyciela, dłużnika i&nbsp;świadczenia, własnoręcznie podpisać i&nbsp;złożyć wraz z&nbsp;oryginałem tytułu wykonawczego osobiście przy ul.&nbsp;Pułaskiego&nbsp;3/1 w&nbsp;Wąbrzeźnie lub listem poleconym. Przy elektronicznym tytule wykonawczym z e-Sądu można złożyć wniosek w systemie EPU (ID kancelarii 3142). Skrytka ePUAP służy do kontaktu z kancelarią. Przed wysłaniem pisma procesowego sprawdź w pouczeniu, w jakiej formie można je skutecznie złożyć.
               </div>
             </details>
             <details class="faq-item">
@@ -523,7 +527,7 @@
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
               </summary>
               <div class="faq-item__body">
-                Wpłaty należy kierować na rachunek w&nbsp;Alior Bank S.A.: <strong class="tabular" translate="no">22 2490 0005 0000 4600 4050 1895</strong> (SWIFT: <span translate="no">ALBPPLPW</span>). W&nbsp;tytule przelewu prosimy podać imię i&nbsp;nazwisko dłużnika (lub nazwę firmy) oraz sygnaturę akt sprawy (np.&nbsp;Km, Kmp, Kms) albo numer obwieszczenia w&nbsp;przypadku rękojmi.
+                Wpłaty należy kierować na rachunek w&nbsp;Alior Bank S.A.: <strong class="tabular" translate="no">22 2490 0005 0000 4600 4050 1895</strong> (SWIFT: <span translate="no">ALBPPLPW</span>). Przy spłacie długu podaj dane dłużnika i sygnaturę akt sprawy. Przy wpłacie rękojmi podaj dane licytanta, sygnaturę sprawy i numer obwieszczenia. Sprawdź warunki wpłaty w obwieszczeniu o licytacji.
               </div>
             </details>
             <details class="faq-item">
@@ -653,6 +657,6 @@
   <!-- Accessible live region for clipboard copy confirmation -->
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="./app.js?v=24" defer></script>
+  <script src="./app.js?v=25" defer></script>
 </body>
 </html>
