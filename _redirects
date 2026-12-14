@@ -1,5 +1,4 @@
 # Przekierowania 301 ze starych adresów WordPress (wabrzezno-komornik.pl)
-https://www.wabrzezno-komornik.pl/* https://wabrzezno-komornik.pl/:splat 301
 /kontakt /#kontakt 301
 /dane-kontaktowe /#kontakt 301
 /nr-konta-bankowego-kancelarii /#rachunek 301
