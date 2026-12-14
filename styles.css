@@ -1993,6 +1993,13 @@ html:has(dialog[open]) {
   }
 }
 
+/* Keep the homepage column flush on phones, including landscape. */
+@media (max-width: 640px), (hover: none) and (pointer: coarse) {
+  .hero__column-wrap {
+    right: 0;
+  }
+}
+
 @media (max-width: 640px) {
   :root {
     --header-height: 60px;
@@ -2087,7 +2094,6 @@ html:has(dialog[open]) {
 
   .hero__column-wrap {
     display: flex;
-    right: var(--gutter);
     height: 100%;
     width: 86px;
   }
@@ -2357,6 +2363,13 @@ html:has(dialog[open]) {
   }
 }
 
+@media (max-width: 319px) {
+  .utility-bar__meta {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
 @media (max-width: 374px) {
   .doc-row,
   .doc-cta {
@@ -2494,29 +2507,10 @@ html:has(dialog[open]) {
   }
 }
 
-.quick-links {
-  display: flex;
-  justify-content: center;
-  align-items: stretch;
-  background: var(--surface-paper);
-  border-top: 1px solid #dbd5c7;
-}
-.quick-links a, .jump-doc, .directions, .payment-links a {
+.jump-doc, .directions, .payment-links a {
   font-weight: 600;
   text-underline-offset: .22em;
 }
-.quick-links a {
-  display: grid;
-  place-items: center;
-  text-align: center;
-  min-height: 48px;
-  padding: .5rem 1.5rem;
-  font-size: .92rem;
-  text-decoration: none;
-  color: var(--ink-primary);
-}
-.quick-links a + a { border-left: 1px solid #dbd5c7; }
-.quick-links a:hover, .quick-links a:focus-visible { background: #e9e3d8; }
 .jump-doc, .directions { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; }
 .payment-links { font-size: .875rem; line-height: 1.85; }
 .payment-links a, .directions { color: #f1d49a; }
@@ -2531,8 +2525,7 @@ html:has(dialog[open]) {
   .payment-panel > .prose { grid-column: 1; grid-row: 1; }
 }
 @media (max-width:640px) {
-  .quick-links a { flex: 1; padding: .55rem .3rem; font-size: .875rem; line-height: 1.35; }
   .plinth-note, .plinth-badge, .plinth-col__body, .hero__lead { font-size: .875rem; }
   .plinth-col__body, .plinth-footer { overflow-wrap: anywhere; }
 }
-@media print { .quick-links, .jump-doc { display: none; } }
+@media print { .jump-doc { display: none; } }
