@@ -1779,13 +1779,7 @@ sup {
   height: 100%;
 }
 
-.mini-map-box__iframe {
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
+
 
 .mini-map-box__overlay {
   position: absolute;
@@ -2535,10 +2529,24 @@ html:has(dialog[open]) {
 .sources a, .town-search a, .auction-guide a { color: var(--ink-primary); text-underline-offset: .2em; text-decoration: underline; }
 .town-search, .auction-guide { margin: 1.25rem 0; }
 .town-search label { display: block; font-weight: 600; }
-.town-search input { font: inherit; font-size: 1rem; color: var(--ink-primary); background: white; width: min(100%,32rem); margin-block: .5rem; border: 1px solid #687481; border-radius: 8px; padding: .8rem; }
+.town-search input { font: inherit; color: var(--ink-primary); background: white; width: min(100%,32rem); margin-block: .5rem; border: 1px solid #687481; border-radius: 8px; padding: .8rem; }
 .town-search .town-results { display: block; margin-top: .25rem; }
 .town-search .town-results:empty { display: none; }
 .town-search .town-results ul { padding-left: 1.25rem; }
 .auction-guide h2 { font-size: 1.6rem; }
 .auction-guide p { margin-block: .6rem; }
 @media print { .town-search { display:none; } }
+
+#wykaz-miejscowosci .town-search, #wykaz-miejscowosci .related-links { font-size: .95rem; line-height: 1.48; }
+#wykaz-miejscowosci .town-search :is(input,label,p,li) { font-size: inherit; }
+@media (max-width: 640px) {
+  #wykaz-miejscowosci .town-search, #wykaz-miejscowosci .related-links { font-size: .875rem; }
+}
+.tag-item a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+#wykaz-miejscowosci details, .doc-row, #jak-zlozyc { scroll-margin-top: 11rem; }
+.map-modal { overflow-y: auto; }
+.map-notice:not([hidden]) { position:absolute; inset:0; z-index:3; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:1rem; padding:1rem; text-align:center; background:var(--surface-stone); }
+.map-notice p { max-width: 42ch; font-size: .92rem; }
+.map-modal__frame-wrap { min-height: 270px; }
+.map-modal__frame-wrap:has(.map-notice:not([hidden])) { height: 270px; }
+.map-modal__iframe[hidden], .map-notice[hidden] { display:none; }

@@ -190,9 +190,20 @@
     const triggers = Array.from(document.querySelectorAll('#open-map-modal, [data-open-map-modal]'));
     if (!modal || !closeBtn || !triggers.length) return;
 
+    const frame = modal.querySelector('#map-modal-iframe');
+    const notice = modal.querySelector('.map-notice');
+    modal.querySelector('#load-map').addEventListener('click', () => {
+      frame.src = frame.dataset.src;
+      notice.hidden = true;
+      frame.hidden = false;
+      closeBtn.focus();
+    });
     let lastTrigger = null;
 
     function restoreFocus() {
+      frame.removeAttribute('src');
+      frame.hidden = true;
+      notice.hidden = false;
       if (lastTrigger && typeof lastTrigger.focus === 'function') {
         lastTrigger.focus();
       }
@@ -410,5 +421,17 @@
     }
     output.append(list);
   });
+  function openDistrict() {
+    const row = document.getElementById(location.hash.slice(1));
+    if (row?.matches('#wykaz-miejscowosci details')) row.open = true;
+  }
+  window.addEventListener('hashchange', openDistrict);
+  for (const link of document.querySelectorAll('.tag-cloud a')) {
+    link.addEventListener('click', () => {
+      const row = document.getElementById(link.hash.slice(1));
+      if (row?.matches('details')) row.open = true;
+    });
+  }
+  openDistrict();
   box.hidden = false;
 })();
