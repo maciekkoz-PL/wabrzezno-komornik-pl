@@ -36,12 +36,10 @@
   <meta name="ICBM" content="53.280423, 18.947634">
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
+  <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-ext-wght-normal.woff2" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" crossorigin>
-  <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=33">
+  <link rel="stylesheet" href="../styles.css?v=34">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -176,7 +174,7 @@
               <li aria-current="page">Deklaracja dostępności</li>
             </ol>
           </nav>
-          <h1 class="page-hero__title">Deklaracja dostępności</h1>
+          <h1 id="a11y-deklaracja" class="page-hero__title">Deklaracja dostępności</h1>
           <p class="page-hero__lead">Informacje o&nbsp;dostępności cyfrowej serwisu internetowego oraz o&nbsp;dostępności architektonicznej lokalu kancelarii przy ul.&nbsp;Pułaskiego&nbsp;3/1 w&nbsp;Wąbrzeźnie.</p>
         </div>
         <div class="page-hero__column" aria-hidden="true">
@@ -194,21 +192,21 @@
         <div class="panel-split">
           <div class="prose">
             <h2>Dostępność cyfrowa serwisu wabrzezno-komornik.pl</h2>
-            <p>
-              <strong>Komornik Sądowy przy Sądzie Rejonowym w&nbsp;Wąbrzeźnie Karolina Pokora-Urbańska — Kancelaria Komornicza nr&nbsp;II w&nbsp;Wąbrzeźnie</strong> zobowiązuje się zapewnić dostępność swojej strony internetowej zgodnie z&nbsp;przepisami ustawy z&nbsp;dnia 4&nbsp;kwietnia 2019&nbsp;r. o&nbsp;dostępności cyfrowej stron internetowych i&nbsp;aplikacji mobilnych podmiotów publicznych. Niniejsza deklaracja dostępności dotyczy serwisu <a href="https://wabrzezno-komornik.pl/">https://wabrzezno-komornik.pl/</a>.
+            <p id="a11y-wstep">
+              <strong id="a11y-podmiot">Komornik Sądowy przy Sądzie Rejonowym w&nbsp;Wąbrzeźnie Karolina Pokora-Urbańska — Kancelaria Komornicza nr&nbsp;II w&nbsp;Wąbrzeźnie</strong> zobowiązuje się zapewnić dostępność swojej strony internetowej zgodnie z&nbsp;przepisami ustawy z&nbsp;dnia 4&nbsp;kwietnia 2019&nbsp;r. o&nbsp;dostępności cyfrowej stron internetowych i&nbsp;aplikacji mobilnych podmiotów publicznych. Niniejsza deklaracja dostępności dotyczy serwisu <a id="a11y-url" href="https://wabrzezno-komornik.pl/">https://wabrzezno-komornik.pl/</a>.
             </p>
 
             <h3>Daty publikacji i&nbsp;aktualizacji</h3>
             <ul>
-              <li><strong>Data publikacji strony internetowej:</strong> <time datetime="2026-12-14">14 grudnia 2026 r.</time></li>
-              <li><strong>Data ostatniej istotnej aktualizacji i&nbsp;przeglądu deklaracji:</strong> <time datetime="2026-12-15">15 grudnia 2026 r.</time></li>
+              <li><strong>Data publikacji strony internetowej:</strong> <time id="a11y-data-publikacja" datetime="2026-12-14">2026-12-14</time></li>
+              <li><strong>Data ostatniej istotnej aktualizacji i&nbsp;przeglądu deklaracji:</strong> <time id="a11y-data-aktualizacja" datetime="2026-12-15">2026-12-15</time></li>
             </ul>
-            <p>
-              Deklarację sporządzono na podstawie samooceny przeprowadzonej przez kancelarię.
+            <p id="a11y-ocena">
+              Deklarację sporządzono dnia <time id="a11y-data-sporzadzenie" datetime="2026-12-15">2026-12-15</time> na podstawie samooceny przeprowadzonej przez kancelarię.
             </p>
 
             <h3>Status pod względem zgodności z&nbsp;ustawą</h3>
-            <p>
+            <p id="a11y-status">
               Strona internetowa jest zgodna z&nbsp;wymaganiami ustawy o&nbsp;dostępności cyfrowej stron internetowych i&nbsp;aplikacji mobilnych podmiotów publicznych oraz standardem WCAG&nbsp;2.1 na poziomie AA. W&nbsp;serwisie zastosowano m.in. łącze przejścia do głównej treści (<code>skip-link</code>), wysoki kontrast tekstu i&nbsp;tła, pełną obsługę nawigacji z&nbsp;poziomu klawiatury, komunikaty dla czytników ekranu (<code>aria-live</code>) oraz semantyczną strukturę nagłówków i&nbsp;tabel.
             </p>
             <p>
@@ -220,29 +218,39 @@
               Na stronie internetowej można korzystać ze standardowych skrótów klawiaturowych przeglądarki internetowej.
             </p>
 
-            <h3>Informacje zwrotne, kontakt i&nbsp;procedura wnioskowo-skargowa</h3>
-            <p>
-              Problemy z&nbsp;dostępnością cyfrową tej strony lub wniosek o&nbsp;udostępnienie informacji w&nbsp;alternatywnej formie można zgłaszać bezpośrednio do kancelarii:
-            </p>
-            <ul>
-              <li><strong>E-mail:</strong> <a href="mailto:wabrzezno2@komornik.pl">wabrzezno2@komornik.pl</a></li>
-              <li><strong>Telefon:</strong> <a class="tabular" href="tel:+48798604934">+48 798 604 934</a></li>
-              <li><strong>Skrytka ePUAP:</strong> <span translate="no">/KS_SR_Wabrzezno/domyslna</span></li>
-              <li><strong>Adres korespondencyjny:</strong> ul.&nbsp;Pułaskiego&nbsp;3/1, <span class="nowrap">87-200</span> Wąbrzeźno</li>
-            </ul>
-            <p>
+            <div id="a11y-kontakt">
+              <h3>Informacje zwrotne, kontakt i&nbsp;procedura wnioskowo-skargowa</h3>
+              <p>
+                Problemy z&nbsp;dostępnością cyfrową tej strony lub wniosek o&nbsp;udostępnienie informacji w&nbsp;alternatywnej formie można zgłaszać bezpośrednio do kancelarii:
+              </p>
+              <ul>
+                <li><strong>Osoba do kontaktu:</strong> <span id="a11y-osoba">Komornik Sądowy Karolina Pokora-Urbańska</span></li>
+                <li><strong>E-mail:</strong> <a id="a11y-email" href="mailto:wabrzezno2@komornik.pl">wabrzezno2@komornik.pl</a></li>
+                <li><strong>Telefon:</strong> <a id="a11y-telefon" class="tabular" href="tel:+48798604934">+48 798 604 934</a></li>
+                <li><strong>Skrytka ePUAP:</strong> <span translate="no">/KS_SR_Wabrzezno/domyslna</span></li>
+                <li><strong>Adres korespondencyjny:</strong> ul.&nbsp;Pułaskiego&nbsp;3/1, <span class="nowrap">87-200</span> Wąbrzeźno</li>
+              </ul>
+            </div>
+            <p id="a11y-procedura">
               Każdy ma prawo wystąpić z&nbsp;żądaniem zapewnienia dostępności cyfrowej tej strony internetowej lub jej elementu, a&nbsp;także z&nbsp;żądaniem udostępnienia informacji za pomocą alternatywnego sposobu dostępu. Żądanie powinno zawierać dane osoby zgłaszającej, wskazanie strony lub elementu oraz preferowany sposób kontaktu. Realizacja żądania następuje bez zbędnej zwłoki, nie później niż w&nbsp;ciągu 7&nbsp;dni od dnia jego złożenia, a&nbsp;w&nbsp;razie braku możliwości dotrzymania tego terminu — w&nbsp;nowym terminie nie dłuższym niż 2&nbsp;miesiące. W&nbsp;przypadku odmowy realizacji żądania lub niewywiązania się z&nbsp;terminów można złożyć skargę do organu nadzoru (kancelarii / Prezesa właściwego sądu rejonowego) lub zwrócić się do <a href="https://bip.brpo.gov.pl/" target="_blank" rel="noopener noreferrer">Rzecznika Praw Obywatelskich</a>.
             </p>
 
-            <h2 id="architektoniczna">Dostępność architektoniczna</h2>
-            <p>
-              Siedziba Kancelarii Komorniczej nr&nbsp;II w&nbsp;Wąbrzeźnie znajduje się przy <strong>ul.&nbsp;Pułaskiego&nbsp;3/1, <span class="nowrap">87-200</span> Wąbrzeźno</strong>.
-            </p>
-            <ul>
-              <li><strong>Wejście i&nbsp;kondygnacja:</strong> lokal kancelarii mieści się na <strong>parterze</strong>, z&nbsp;wejściem <strong>bezpośrednio z&nbsp;poziomu ulicy — bez schodów</strong>.</li>
-              <li><strong>Pies asystujący:</strong> do lokalu kancelarii można wejść z&nbsp;psem asystującym oraz psem przewodnikiem.</li>
-              <li><strong>Komunikacja alternatywna:</strong> w&nbsp;kancelarii nie zainstalowano pętli indukcyjnej i&nbsp;nie ma stałego tłumacza polskiego języka migowego (PJM). W&nbsp;razie potrzeby skorzystania z&nbsp;innej formy komunikacji prosimy o&nbsp;wcześniejszy kontakt mailowy lub przez ePUAP.</li>
-            </ul>
+            <div id="a11y-architektura">
+              <h2 id="architektoniczna">Dostępność architektoniczna</h2>
+              <p>
+                Siedziba Kancelarii Komorniczej nr&nbsp;II w&nbsp;Wąbrzeźnie znajduje się przy <strong>ul.&nbsp;Pułaskiego&nbsp;3/1, <span class="nowrap">87-200</span> Wąbrzeźno</strong>.
+              </p>
+              <ul>
+                <li><strong>Wejście i&nbsp;kondygnacja:</strong> lokal kancelarii mieści się na <strong>parterze</strong>, z&nbsp;wejściem <strong>bezpośrednio z&nbsp;poziomu ulicy — bez schodów</strong>.</li>
+                <li><strong>Pies asystujący:</strong> do lokalu kancelarii można wejść z&nbsp;psem asystującym oraz psem przewodnikiem.</li>
+                <li><strong>Komunikacja alternatywna:</strong> w&nbsp;kancelarii nie zainstalowano pętli indukcyjnej i&nbsp;nie ma stałego tłumacza polskiego języka migowego (PJM). W&nbsp;razie potrzeby skorzystania z&nbsp;innej formy komunikacji prosimy o&nbsp;wcześniejszy kontakt mailowy lub przez ePUAP.</li>
+              </ul>
+            </div>
+
+            <div id="a11y-aplikacje">
+              <h2>Aplikacje mobilne</h2>
+              <p>Kancelaria Komornicza nr&nbsp;II w&nbsp;Wąbrzeźnie nie udostępnia aplikacji mobilnych.</p>
+            </div>
 
             <p class="related-links">
               Zobacz również: <a href="../kancelaria/">O&nbsp;kancelarii i&nbsp;właściwość</a> · <a href="../kancelaria/#rodo">Klauzula informacyjna RODO</a> · <a href="../wzory-pism/">Wzory pism</a>.
@@ -287,7 +295,7 @@
     </section>
 
     <div class="container sources">
-      <p><strong>Źródła prawne</strong> · <a href="https://eli.gov.pl/eli/DU/2019/848/ogl">Ustawa o dostępności cyfrowej</a> · <a href="https://eli.gov.pl/eli/DU/2019/1696/ogl">Ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami</a></p>
+      <p><strong>Źródła prawne</strong> · <a href="https://eli.gov.pl/eli/DU/2019/848/ogl" target="_blank" rel="noopener noreferrer">Ustawa o dostępności cyfrowej</a> · <a href="https://eli.gov.pl/eli/DU/2019/1696/ogl" target="_blank" rel="noopener noreferrer">Ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami</a></p>
       <p>Aktualizacja informacji i odnośników <time datetime="2026-12-15">15 grudnia 2026 r.</time></p>
     </div>
 
@@ -353,12 +361,12 @@
   <!-- Accessible live region for clipboard copy confirmation -->
   <nav class="mobile-actions" aria-label="Szybkie działania" hidden>
     <a href="tel:+48798604934"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2z"/></svg>Zadzwoń</a>
-    <a href="https://maps.app.goo.gl/shc6ti2JzGJ9Pe187"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Dojazd</a>
+    <a href="https://maps.app.goo.gl/shc6ti2JzGJ9Pe187" target="_blank" rel="noopener noreferrer"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Dojazd<span class="sr-only"> (otwiera się w&nbsp;nowej karcie)</span></a>
     <a href="/wzory-pism/"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>Wnioski</a>
     <a href="/#rachunek"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l10-6 10 6H2zM5 11v7m5-7v7m4-7v7m5-7v7M2 21h20"/></svg>Wpłata</a>
   </nav>
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=32" defer></script>
+  <script src="../app.js?v=33" defer></script>
 </body>
 </html>

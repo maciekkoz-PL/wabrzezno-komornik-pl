@@ -514,7 +514,19 @@
       matches.textContent = 'Brak wyników. Sprawdź pisownię lub skontaktuj się z kancelarią.';
       return;
     }
-    const score = row => row.name === q ? 4 : row.name.startsWith(q) ? 3 : row.name.includes(q) ? 2 : 1;
+    const score = row => {
+      let s = row.isMain ? 20 : row.district ? 8 : 0;
+      if (row.name === q) s += 120;
+      if (row.kwPhrases.includes(q)) s += 105;
+      if (terms.every(t => row.nameWords.includes(t))) s += 80;
+      if (terms.every(t => row.kwWordSet.has(t))) s += 75;
+      if (row.name.startsWith(q)) s += 60;
+      if (terms.every(t => row.nameWords.some(w => w.startsWith(t)))) s += 45;
+      if (terms.every(t => row.kwWords.some(w => w.startsWith(t)))) s += 40;
+      if (terms.every(t => row.wordSet.has(t))) s += 25;
+      if (terms.every(t => row.words.some(w => w.startsWith(t)))) s += 15;
+      return s;
+    };
     found.sort((a,b) => score(b) - score(a));
     const list = document.createElement('ul');
     for (const row of found.slice(0,8)) {
@@ -534,10 +546,32 @@
     if (index || loading) return;
     loading = true;
     try {
-      const response = await fetch('/assets/szukaj.json?v=3');
+      const response = await fetch('/assets/szukaj.json?v=4');
       if (!response.ok) throw Error();
-      index = (await response.json()).map(([title,path,content,district]) =>
-        ({title,path,district,name:plain(district ? title.split(' — ')[0] : title),text:plain(district ? title.split(' — ')[0] : title+' '+content)}));
+      index = (await response.json()).map(([title,path,content,district,keywords]) => {
+        const name = plain(district ? title.split(' — ')[0] : title);
+        const kwRaw = keywords || '';
+        const kwPhrases = kwRaw ? kwRaw.split('|').map(plain).filter(Boolean) : [];
+        const kwWords = kwRaw ? plain(kwRaw).split(' ').filter(Boolean) : [];
+        const text = plain(district ? title.split(' — ')[0] : title+' '+content+' '+kwRaw);
+        const words = text ? text.split(' ') : [];
+        const isFaq = path.includes('#pytanie-');
+        return {
+          title,
+          path,
+          district,
+          name,
+          nameWords: name ? name.split(' ') : [],
+          kwPhrases,
+          kwWords,
+          kwWordSet: new Set(kwWords),
+          text,
+          words,
+          wordSet: new Set(words),
+          isFaq,
+          isMain: !district && !isFaq
+        };
+      });
       show();
     } catch {
       matches.textContent = 'Nie udało się pobrać wykazu. Skorzystaj z tematów poniżej.';

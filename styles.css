@@ -99,7 +99,7 @@
   --brass-on-dark-hover: #D6B572;
 
   --status-open: #34D399;
-  --status-open-text: #15803D;
+  --status-open-text: #14532D;
   --status-open-bg: #DCFCE7;
 
   --hairline: rgba(9, 26, 46, 0.10);
@@ -959,7 +959,7 @@ sup {
   font-size: 1.0625rem;
   font-weight: 700;
   color: var(--ink-on-navy);
-  letter-spacing: 0.015em;
+  letter-spacing: 0;
   word-break: break-word;
 }
 
@@ -993,7 +993,7 @@ sup {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 6px 10px;
 }
 
 .plinth-badge {
@@ -1738,7 +1738,7 @@ sup {
 
 .doc-actions {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: flex-start;
   gap: 6px;
@@ -2647,8 +2647,18 @@ html:has(dialog[open]) {
   .hero__column-wrap,
   .page-hero__column,
   .map-modal,
-  .qr-modal {
+  .qr-modal,
+  .jump-doc,
+  .town-search,
+  .mobile-actions,
+  .office-search,
+  .form-picker,
+  .save-contact {
     display: none !important;
+  }
+
+  .doc-row[hidden] {
+    display: flex !important;
   }
 
   body,
@@ -2671,6 +2681,10 @@ html:has(dialog[open]) {
     background: #ffffff !important;
     color: #091a2e !important;
     box-shadow: none !important;
+  }
+
+  body {
+    padding-bottom: 0 !important;
   }
 
   .site-header {
@@ -2741,16 +2755,10 @@ html:has(dialog[open]) {
   scroll-margin-top: calc(var(--header-height) + 22px);
 }
 #oplata { display: block; }
-.doc-actions { flex-wrap: wrap; }
 @media (min-width:1061px) {
   .payment-panel > aside { grid-column: 2; grid-row: 1; }
   .payment-panel > .prose { grid-column: 1; grid-row: 1; }
 }
-@media (max-width:640px) {
-  .plinth-note, .plinth-badge, .plinth-col__body, .hero__lead { font-size: .875rem; }
-  .plinth-col__body, .plinth-footer { overflow-wrap: anywhere; }
-}
-@media print { .jump-doc { display: none; } }
 
 .sources { padding-block: 1.4rem; font-size: .9rem; color: var(--ink-secondary); }
 .sources p, .town-search p { margin: .45rem 0; }
@@ -2763,28 +2771,23 @@ html:has(dialog[open]) {
 .town-search .town-results ul { padding-left: 1.25rem; }
 .auction-guide h2 { font-size: 1.6rem; }
 .auction-guide p { margin-block: .6rem; }
-@media print { .town-search { display:none; } }
 
 #wykaz-miejscowosci .town-search, #wykaz-miejscowosci .related-links { font-size: .95rem; line-height: 1.48; }
 #wykaz-miejscowosci .town-search :is(input,label,p,li) { font-size: inherit; }
-@media (max-width: 640px) {
-  #wykaz-miejscowosci .town-search, #wykaz-miejscowosci .related-links { font-size: .875rem; }
-}
 .tag-item a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 #wykaz-miejscowosci details, .doc-row, #jak-zlozyc { scroll-margin-top: 11rem; }
+#a11y-procedura { margin-top: 10px; }
+#a11y-architektura, #a11y-aplikacje { margin-top: 22px; }
 
 /* Office front page and common task controls */
 .line-icon { flex:none; }
-.office-data summary { cursor:pointer; font:600 .89rem/1.5 var(--font-body); text-decoration: underline; text-underline-offset: .24em; }
-.office-data summary { color:#f1d49a; padding-block:5px; }
+.office-data summary { cursor:pointer; font:600 .89rem/1.5 var(--font-body); text-decoration: underline; text-underline-offset: .24em; color:#f1d49a; padding-block:5px; }
 .office-data p { margin: 4px 0 12px; font-size:.88rem; overflow-wrap:anywhere; }
 .save-contact { text-decoration:none; }
 .save-contact .line-icon { width:18px; }
 .plinth-footer .copy-btn { font-size:.85rem; padding-inline:12px; }
-.plinth-footer { gap:6px 10px; }
 .plinth-note, .plinth-badge { font-size:.875rem; }
 .plinth-col__body { line-height:1.55; }
-.plinth-iban { letter-spacing:0; }
 .topic-link { height:100%; }
 .topic-link .line-icon { color:var(--brass-on-light); }
 .topic-link__text { flex:1; }
@@ -2815,12 +2818,17 @@ html:has(dialog[open]) {
 .auction-choices { display:flex; flex-wrap:wrap; gap:12px; margin:20px 0 10px; }
 .auction-choices a.btn { color:white; text-decoration:none; min-width:13rem; }
 @media (min-width:900px) {
-  #sprawy .container { display:grid; grid-template-columns:1fr 26rem; align-items:center; gap:20px; }
-  #sprawy .section__header, .office-search { margin:0; }
+  #sprawy .container { display:grid; grid-template-columns:1fr 26rem; align-items:center; gap:20px; container-type:inline-size; }
+  #sprawy .section__header { margin:0; align-self:start; padding-top:4px; }
+  #sprawy .office-search { margin:0; }
   #sprawy .topic-index { grid-column:1/-1; }
-  #sprawy .section__header { align-self:start; padding-top:4px; }
-  #sprawy .container { container-type:inline-size; }
-  #matches:not(:empty) { margin-left:calc(26rem - 100cqw); }
+  #sprawy #matches:not(:empty) { margin-left:calc(26rem - 100cqw); }
+}
+@media (max-width:640px) {
+  .plinth-note, .plinth-badge, .plinth-col__body, .hero__lead { font-size: .875rem; }
+  .plinth-col__body, .plinth-footer { overflow-wrap: anywhere; }
+  #wykaz-miejscowosci .town-search, #wykaz-miejscowosci .related-links { font-size: .875rem; }
+  #mapa .section__header { flex-wrap:wrap; }
 }
 @media (max-width:760px) {
   .plinth-col__title { font-size:1.28rem; }
@@ -2847,7 +2855,7 @@ html:has(dialog[open]) {
   .mobile-actions a:focus-visible { outline:2px solid #edce90; outline-offset:-4px; }
   body:has(.nav-mobile[data-open=true], dialog[open], input:focus, select:focus) .mobile-actions { display:none; }
   .toast { bottom:calc(var(--action-height) + 10px); max-width:90vw; }
-  .site-footer { font-size:.86rem; }
+  .site-footer { padding: 16px 0 28px; font-size: .86rem; }
 }
 @media (max-width:370px) {
   .office-search input { padding-left:38px; }
@@ -2855,16 +2863,7 @@ html:has(dialog[open]) {
   .plinth-col { padding-inline:12px; }
   .topic-link { padding-inline:11px; }
 }
-@media print {
-  .mobile-actions, .office-search, .form-picker, .save-contact { display:none!important; }
-  .doc-row[hidden] { display:flex; }
-  body { padding-bottom:0; }
-}
 details[id^="pytanie-"] { scroll-margin-top:calc(var(--header-height) + 18px); }
-
-@media (max-width:640px) {
-  #mapa .section__header { flex-wrap:wrap; }
-}
 @media (max-width:540px) {
   .topic-index { grid-template-columns: minmax(0,1fr); }
   .topic-link { gap:14px; padding:13px 15px; }
