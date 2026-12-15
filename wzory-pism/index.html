@@ -16,6 +16,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="shortcut icon" href="/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
   <!-- OpenGraph / Local SEO & GEO -->
   <meta property="og:type" content="website">
@@ -35,8 +36,12 @@
   <meta name="ICBM" content="53.280423, 18.947634">
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-ext-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" crossorigin>
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=32">
+  <link rel="stylesheet" href="../styles.css?v=33">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -180,6 +185,44 @@
           }
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://wabrzezno-komornik.pl/wzory-pism/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Czy wniosek o wszczęcie egzekucji można wysłać wyłącznie e-mailem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nie, jeżeli do wszczęcia egzekucji wymagany jest oryginał tytułu wykonawczego z klauzulą wykonalności nadaną na piśmie. Wniosek wraz z oryginałem tytułu należy złożyć w kancelarii przy ul. Pułaskiego 3/1 w Wąbrzeźnie albo wysłać listem poleconym. Wyjątek stanowią tytuły elektroniczne z e-Sądu (EPU), dla których sąd udostępnia wydruk weryfikacyjny."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Który format pliku wybrać: PDF, DOCX czy ODT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Format PDF zachowuje stały układ pól i nadaje się do wypełnienia na urządzeniu lub wydrukowania i wypełnienia odręcznie. Pliki DOCX (Microsoft Word) oraz ODT (LibreOffice Writer) umożliwiają swobodne dopisywanie szerszych opisów majątku dłużnika i dodatkowych wniosków."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ile egzemplarzy wniosku należy złożyć w kancelarii?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Do kancelarii składa się jeden podpisany oryginał wniosku wraz z oryginałem tytułu wykonawczego. Warto przygotować drugi egzemplarz jako własną kopię — przy osobistym złożeniu kancelaria potwierdza na niej datę wpływu, a przy wysyłce pocztą dowodem jest potwierdzenie nadania listu poleconego."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy pobranie i złożenie wzoru podlega opłacie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pobranie formularzy ze strony kancelarii jest bezpłatne. Samo złożenie wniosku egzekucyjnego w kancelarii nie podlega opłacie początkowej, z wyjątkiem wniosku o doręczenie korespondencji (opłata stała 60 zł na podstawie u.k.k.) oraz ewentualnych wydatków w toku postępowania, o których komornik zawiadamia wierzyciela."
+          }
+        }
+      ]
     }
   ]
 }
@@ -301,6 +344,7 @@
               <h2 class="doc-row__title">Wniosek o&nbsp;wszczęcie egzekucji</h2>
               <p class="doc-row__desc">Podstawowy wniosek egzekucyjny dla wierzyciela. Wymaga załączenia oryginału tytułu wykonawczego z&nbsp;klauzulą wykonalności.</p>
               <p class="doc-row__guide">Instrukcja: <a href="../dla-wierzyciela/">Dla wierzyciela</a></p>
+              <p class="doc-row__sizes">Rozmiary plików: PDF 109 KB · DOCX 3 KB · ODT 15 KB</p>
             </div>
             <div class="doc-row__meta doc-actions">
               <a aria-label="Pobierz PDF — wniosek o wszczęcie egzekucji" class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-wszczecie-egzekucji.pdf?v=26" download="wniosek-o-wszczecie-egzekucji.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz PDF</a>
@@ -314,6 +358,7 @@
               <h2 class="doc-row__title">Wniosek o&nbsp;wszczęcie egzekucji — alimenty</h2>
               <p class="doc-row__desc">Formularz dla spraw o&nbsp;świadczenia alimentacyjne. Do wniosku należy dołączyć oryginał wyroku sądu lub ugody z&nbsp;klauzulą wykonalności.</p>
               <p class="doc-row__guide">Instrukcja: <a href="../alimenty/">Egzekucja alimentów</a></p>
+              <p class="doc-row__sizes">Rozmiary plików: PDF 118 KB · DOCX 3 KB · ODT 16 KB</p>
             </div>
             <div class="doc-row__meta doc-actions">
               <a aria-label="Pobierz PDF — wniosek o egzekucję alimentów" class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.pdf?v=26" download="wniosek-o-wszczecie-egzekucji-alimenty.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz PDF</a>
@@ -327,6 +372,7 @@
               <h2 class="doc-row__title">Wniosek o&nbsp;dokonanie doręczenia korespondencji</h2>
               <p class="doc-row__desc">Wniosek składany na podstawie art.&nbsp;139<sup>1</sup>&nbsp;§&nbsp;1&nbsp;k.p.c. o&nbsp;osobiste doręczenie pisma procesowego przez komornika sądowego.</p>
               <p class="doc-row__guide">Instrukcja: <a href="../doreczenie-korespondencji/">Doręczenie korespondencji</a></p>
+              <p class="doc-row__sizes">Rozmiary plików: PDF 77 KB · DOCX 2 KB · ODT 13 KB</p>
             </div>
             <div class="doc-row__meta doc-actions">
               <a aria-label="Pobierz PDF — wniosek o doręczenie" class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.pdf?v=26" download="wniosek-o-dokonanie-doreczenia.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz PDF</a>
@@ -343,10 +389,73 @@
             <li>Dołącz oryginał tytułu wykonawczego z&nbsp;klauzulą wykonalności (lub pismo sądowe do doręczenia) i&nbsp;złóż w&nbsp;kancelarii przy ul.&nbsp;Pułaskiego&nbsp;3/1 w&nbsp;Wąbrzeźnie albo wyślij listem poleconym.</li>
           </ol>
         </div>
+        <div class="doc-checklist">
+          <h2>Sprawdź przed wysłaniem wniosku</h2>
+          <ul>
+            <li>Własnoręczny podpis pod wnioskiem (lub kwalifikowany podpis elektroniczny w&nbsp;przypadku dopuszczonej korespondencji elektronicznej).</li>
+            <li>Oryginał tytułu wykonawczego z&nbsp;klauzulą wykonalności (albo zobowiązanie sądu przy doręczeniu na podstawie art.&nbsp;139<sup>1</sup>&nbsp;§&nbsp;1&nbsp;k.p.c.).</li>
+            <li>Pełne dane identyfikujące strony: PESEL, NIP lub KRS, aktualny adres zamieszkania lub siedziby oraz numer rachunku bankowego wierzyciela.</li>
+            <li>Przy właściwości z&nbsp;wyboru wierzyciela poza rewirem Sądu Rejonowego w&nbsp;Wąbrzeźnie — pisemne oświadczenie o&nbsp;wyborze komornika na podstawie art.&nbsp;10&nbsp;ust.&nbsp;3&nbsp;u.k.s.</li>
+            <li>Przy wniosku o&nbsp;doręczenie korespondencji — potwierdzenie opłaty 60&nbsp;zł uiszczonej na rachunek kancelarii w&nbsp;Alior Bank.</li>
+          </ul>
+        </div>
         <p class="doc-footnote">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
           <span>Uwaga: wniosku wymagającego oryginału tytułu wykonawczego nie można złożyć wyłącznie <span class="nowrap">e-mailem</span> — oryginał dokumentu należy dostarczyć osobiście lub pocztą (wyjątek stanowią tytuły elektroniczne z&nbsp;<span class="nowrap">e-Sądu</span> EPU).</span>
         </p>
+      </div>
+    </section>
+
+    <div class="section-plinth" aria-hidden="true"></div>
+
+    <section class="section section--paper" id="faq-wzory" aria-labelledby="faq-wzory-heading">
+      <div class="container">
+        <div class="section__header">
+          <div>
+            <h2 class="section__title" id="faq-wzory-heading">Najczęstsze pytania o&nbsp;formularze wniosków</h2>
+          </div>
+        </div>
+        <div class="faq-grid">
+          <details class="faq-item" id="pytanie-1">
+            <summary class="faq-item__summary">
+              <span>Czy wniosek o&nbsp;wszczęcie egzekucji można wysłać wyłącznie e-mailem?</span>
+              <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Nie, jeżeli do wszczęcia egzekucji wymagany jest oryginał tytułu wykonawczego z&nbsp;klauzulą wykonalności nadaną na piśmie. Wniosek wraz z&nbsp;oryginałem tytułu należy złożyć w&nbsp;kancelarii przy ul.&nbsp;Pułaskiego&nbsp;3/1 w&nbsp;Wąbrzeźnie albo wysłać listem poleconym. Wyjątek stanowią tytuły elektroniczne z&nbsp;e-Sądu (EPU), dla których sąd udostępnia wydruk weryfikacyjny.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="pytanie-2">
+            <summary class="faq-item__summary">
+              <span>Który format pliku wybrać: PDF, DOCX czy ODT?</span>
+              <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Format PDF zachowuje stały układ pól i&nbsp;nadaje się do wypełnienia na urządzeniu lub wydrukowania i&nbsp;wypełnienia odręcznie. Pliki DOCX (Microsoft Word) oraz ODT (LibreOffice Writer) umożliwiają swobodne dopisywanie szerszych opisów majątku dłużnika i&nbsp;dodatkowych wniosków.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="pytanie-3">
+            <summary class="faq-item__summary">
+              <span>Ile egzemplarzy wniosku należy złożyć w&nbsp;kancelarii?</span>
+              <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Do kancelarii składa się jeden podpisany oryginał wniosku wraz z&nbsp;oryginałem tytułu wykonawczego. Warto przygotować drugi egzemplarz jako własną kopię — przy osobistym złożeniu kancelaria potwierdza na niej datę wpływu, a&nbsp;przy wysyłce pocztą dowodem jest potwierdzenie nadania listu poleconego.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="pytanie-4">
+            <summary class="faq-item__summary">
+              <span>Czy pobranie i&nbsp;złożenie wzoru podlega opłacie?</span>
+              <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-item__body">
+              <p>Pobranie formularzy ze strony kancelarii jest bezpłatne. Samo złożenie wniosku egzekucyjnego w&nbsp;kancelarii nie podlega opłacie początkowej, z&nbsp;wyjątkiem wniosku o&nbsp;doręczenie korespondencji (opłata stała 60&nbsp;zł na podstawie u.k.k.) oraz ewentualnych wydatków w&nbsp;toku postępowania, o&nbsp;których komornik zawiadamia wierzyciela.</p>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
@@ -422,6 +531,6 @@
   </nav>
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=31" defer></script>
+  <script src="../app.js?v=32" defer></script>
 </body>
 </html>

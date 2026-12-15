@@ -11,7 +11,7 @@
 
   /* ------------------------------------------------------------------------
      1. Live Office Status (Europe/Warsaw)
-     Mon: 8:30–17:00 | Tue–Fri: 8:30–15:15 | Hidden when closed
+     Mon: 8:30–17:00 | Tue–Fri: 8:30–15:15 | Next opening when closed
      ------------------------------------------------------------------------ */
   function getPolishHolidaySet(year) {
     const a = year % 19;
@@ -54,6 +54,31 @@
     ]);
   }
 
+  const holidayCache = new Map();
+  function getHolidaysForYear(year) {
+    if (!holidayCache.has(year)) {
+      holidayCache.set(year, getPolishHolidaySet(year));
+    }
+    return holidayCache.get(year);
+  }
+
+  function isWorkingDayUtc(dt) {
+    const dow = dt.getUTCDay();
+    if (dow === 0 || dow === 6) return false;
+    const y = dt.getUTCFullYear();
+    const mm = String(dt.getUTCMonth() + 1).padStart(2, '0');
+    const dd = String(dt.getUTCDate()).padStart(2, '0');
+    return !getHolidaysForYear(y).has(`${mm}-${dd}`);
+  }
+
+  const WEEKDAY_LOCATIVE = {
+    1: 'w poniedziałek',
+    2: 'we wtorek',
+    3: 'w środę',
+    4: 'w czwartek',
+    5: 'w piątek',
+  };
+
   function updateOfficeStatus() {
     const statusWrap = document.getElementById('office-status');
     const statusTextEl = document.getElementById('office-status-text');
@@ -66,7 +91,6 @@
         year: 'numeric',
         month: '2-digit',
         day: '2-digit',
-        weekday: 'short',
         hour: '2-digit',
         minute: '2-digit',
         hourCycle: 'h23',
@@ -74,41 +98,70 @@
 
       const map = Object.fromEntries(parts.map((p) => [p.type, p.value]));
       const year = parseInt(map.year, 10);
-      const mmdd = `${map.month}-${map.day}`;
-      const day = (map.weekday || '').toLowerCase();
+      const month = parseInt(map.month, 10);
+      const dayNum = parseInt(map.day, 10);
       const hour = parseInt(map.hour, 10);
       const minute = parseInt(map.minute, 10);
+
+      if ([year, month, dayNum, hour, minute].some(Number.isNaN)) {
+        throw new Error('Invalid date parts');
+      }
+
+      const todayUtc = new Date(Date.UTC(year, month - 1, dayNum));
+      const dow = todayUtc.getUTCDay();
       const mins = hour * 60 + minute;
+      const openStart = 8 * 60 + 30;
+      const todayWorking = isWorkingDayUtc(todayUtc);
 
       let isOpen = false;
       let label = '';
 
-      if (!Number.isNaN(year) && !getPolishHolidaySet(year).has(mmdd)) {
-        if (day.startsWith('pon')) {
-          isOpen = mins >= 8 * 60 + 30 && mins < 17 * 60;
+      if (todayWorking) {
+        if (dow === 1) {
+          isOpen = mins >= openStart && mins < 17 * 60;
           if (isOpen) label = 'Kancelaria czynna dziś do 17:00';
-        } else if (
-          day.startsWith('wt') ||
-          day.startsWith('śr') ||
-          day.startsWith('czw') ||
-          day.startsWith('pt')
-        ) {
-          isOpen = mins >= 8 * 60 + 30 && mins < 15 * 60 + 15;
+        } else if (dow >= 2 && dow <= 5) {
+          isOpen = mins >= openStart && mins < 15 * 60 + 15;
           if (isOpen) label = 'Kancelaria czynna dziś do 15:15';
         }
       }
 
-      if (isOpen) {
+      if (!isOpen) {
+        if (todayWorking && mins < openStart) {
+          label = 'Otwarcie dziś o 8:30';
+        } else {
+          for (let offset = 1; offset <= 14; offset += 1) {
+            const cand = new Date(Date.UTC(year, month - 1, dayNum + offset));
+            if (isWorkingDayUtc(cand)) {
+              if (offset === 1) {
+                label = 'Otwarcie jutro o 8:30';
+              } else if (offset <= 6 && WEEKDAY_LOCATIVE[cand.getUTCDay()]) {
+                label = `Otwarcie ${WEEKDAY_LOCATIVE[cand.getUTCDay()]} o 8:30`;
+              } else {
+                const dd = String(cand.getUTCDate()).padStart(2, '0');
+                const mm = String(cand.getUTCMonth() + 1).padStart(2, '0');
+                label = `Otwarcie ${dd}.${mm} o 8:30`;
+              }
+              break;
+            }
+          }
+        }
+      }
+
+      if (label) {
         statusTextEl.textContent = label;
-        statusDotEl.classList.add('status-dot--open');
+        statusDotEl.classList.toggle('status-dot--open', isOpen);
+        statusDotEl.classList.toggle('status-dot--next', !isOpen);
         statusWrap.hidden = false;
       } else {
         statusWrap.hidden = true;
         statusTextEl.textContent = '';
+        statusDotEl.classList.remove('status-dot--open', 'status-dot--next');
       }
     } catch (_) {
       statusWrap.hidden = true;
       statusTextEl.textContent = '';
+      statusDotEl.classList.remove('status-dot--open', 'status-dot--next');
     }
   }
 
@@ -153,9 +206,7 @@
             const ta = document.createElement('textarea');
             ta.value = value;
             ta.setAttribute('readonly', '');
-            ta.style.position = 'fixed';
-            ta.style.left = '-9999px';
-            ta.style.opacity = '0';
+            ta.className = 'sr-only';
             document.body.appendChild(ta);
             ta.select();
             copied = document.execCommand('copy');
@@ -182,12 +233,12 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Expandable Mini Google Map Modal (<dialog>)
+     3. Accessible Native <dialog> Modals (Expanded Google Map & ZBP QR Code)
      ------------------------------------------------------------------------ */
-  function initMapModal() {
-    const modal = document.getElementById('map-modal');
-    const closeBtn = document.getElementById('close-map-modal');
-    const triggers = Array.from(document.querySelectorAll('#open-map-modal, [data-open-map-modal]'));
+  function bindDialogModal(modalId, closeId, triggerSelector) {
+    const modal = document.getElementById(modalId);
+    const closeBtn = document.getElementById(closeId);
+    const triggers = Array.from(document.querySelectorAll(triggerSelector));
     if (!modal || !closeBtn || !triggers.length) return;
 
     let lastTrigger = null;
@@ -229,6 +280,14 @@
     });
 
     modal.addEventListener('close', restoreFocus);
+  }
+
+  function initMapModal() {
+    bindDialogModal('map-modal', 'close-map-modal', '#open-map-modal, [data-open-map-modal]');
+  }
+
+  function initQrModal() {
+    bindDialogModal('qr-modal', 'close-qr-modal', '[data-open-qr-modal]');
   }
 
   /* ------------------------------------------------------------------------
@@ -348,6 +407,7 @@
     window.addEventListener('pageshow', updateOfficeStatus);
     initCopyButtons();
     initMapModal();
+    initQrModal();
     initMobileNav();
     initTouchPressFeedback();
   });
@@ -474,7 +534,7 @@
     if (index || loading) return;
     loading = true;
     try {
-      const response = await fetch('/assets/szukaj.json?v=2');
+      const response = await fetch('/assets/szukaj.json?v=3');
       if (!response.ok) throw Error();
       index = (await response.json()).map(([title,path,content,district]) =>
         ({title,path,district,name:plain(district ? title.split(' — ')[0] : title),text:plain(district ? title.split(' — ')[0] : title+' '+content)}));
