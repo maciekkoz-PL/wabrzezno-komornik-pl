@@ -16,6 +16,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="shortcut icon" href="/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
   <!-- OpenGraph / Local SEO & GEO -->
   <meta property="og:type" content="website">
@@ -35,8 +36,12 @@
   <meta name="ICBM" content="53.280423, 18.947634">
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-ext-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" crossorigin>
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=32">
+  <link rel="stylesheet" href="../styles.css?v=33">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -339,6 +344,15 @@
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                   <span class="copy-btn__label">Kopiuj numer konta</span>
                 </button>
+                  <button
+                  type="button"
+                  class="copy-btn copy-btn--soft"
+                  data-open-qr-modal
+                  aria-label="Pokaż kod QR do przelewu bankowego"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3z"/><path d="M17 17h4v4h-4z"/><path d="M14 20h1"/></svg>
+                  <span>Kod QR do przelewu</span>
+                </button>
                 </div>
               </div>
             </aside>
@@ -467,6 +481,41 @@
     </div>
   </dialog>
 
+  <!-- Native ZBP Transfer QR Code Dialog -->
+  <dialog id="qr-modal" class="qr-modal" aria-labelledby="qr-modal-title">
+    <div class="map-modal__header">
+      <div>
+        <h2 class="map-modal__title" id="qr-modal-title">Kod&nbsp;QR do przelewu bankowego</h2>
+        <p class="map-modal__sub">Standard ZBP — zeskanuj w&nbsp;aplikacji mobilnej swojego banku</p>
+      </div>
+      <button type="button" id="close-qr-modal" class="btn btn--primary btn--compact" aria-label="Zamknij okno z kodem QR">
+        Zamknij
+      </button>
+    </div>
+    <div class="qr-modal__body">
+      <div class="qr-modal__img-wrap">
+        <img class="qr-modal__img" src="/assets/qr-przelew-zbp.svg" alt="Kod QR ZBP do przelewu na rachunek Alior Bank S.A. Kancelarii Komorniczej nr II w Wąbrzeźnie" width="246" height="246">
+      </div>
+      <div class="qr-modal__meta">
+        <p><strong>Odbiorca:</strong> Komornik Wąbrzeźno</p>
+        <p><strong>Rachunek (Alior Bank S.A.):</strong><br><span class="tabular qr-modal__iban" translate="no">22 2490 0005 0000 4600 4050 1895</span></p>
+        <p><strong>Tytuł przelewu:</strong> Po zeskanowaniu wpisz opłatę (np.&nbsp;60&nbsp;zł) oraz podaj imię i&nbsp;nazwisko powoda + sygnaturę akt sądowych.</p>
+      </div>
+      <div class="qr-modal__actions">
+        <button
+          type="button"
+          class="copy-btn copy-btn--brass"
+          data-copy="22 2490 0005 0000 4600 4050 1895"
+          data-copy-label="numer rachunku bankowego"
+          aria-label="Kopiuj numer rachunku bankowego kancelarii"
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span class="copy-btn__label">Kopiuj numer konta</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
   <footer class="site-footer">
     <div class="container">
       <p class="site-footer__sig">Komornik Sądowy Karolina Pokora-Urbańska · Kancelaria Komornicza nr&nbsp;II · ul.&nbsp;Pułaskiego&nbsp;3/1, 87-200 Wąbrzeźno · <a class="tabular" href="tel:+48798604934">+48 798 604 934</a> · <a href="mailto:wabrzezno2@komornik.pl">wabrzezno2@komornik.pl</a> · <span class="tabular" translate="no">NIP: 8291658517 · REGON: 389986471 · ID EPU: 3142</span>&nbsp;·&nbsp;<a href="../kancelaria/#rodo">RODO</a> · <a href="../deklaracja-dostepnosci/">Deklaracja dostępności</a></p>
@@ -482,6 +531,6 @@
   </nav>
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=31" defer></script>
+  <script src="../app.js?v=32" defer></script>
 </body>
 </html>

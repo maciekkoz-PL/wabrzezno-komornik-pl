@@ -1,0 +1,23 @@
+{
+  "name": "Komornik Sądowy przy Sądzie Rejonowym w Wąbrzeźnie — Karolina Pokora-Urbańska",
+  "short_name": "Komornik Wąbrzeźno",
+  "description": "Kancelaria Komornicza nr II w Wąbrzeźnie — informacje dla wierzycieli, dłużników, alimenty, licytacje i wzory pism.",
+  "lang": "pl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#F6F5F0",
+  "theme_color": "#091A2E",
+  "icons": [
+    {
+      "src": "/assets/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
