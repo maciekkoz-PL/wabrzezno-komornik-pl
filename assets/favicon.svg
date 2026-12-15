@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#091A2E"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#C8A45D" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="9.5" y="40.5" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="38" font-weight="600" fill="#F6F5F0">K</text>
+  <text x="27.5" y="47.5" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="38" font-weight="600" fill="#C8A45D" stroke="#091A2E" stroke-width="3.2" paint-order="stroke">U</text>
+</svg>
