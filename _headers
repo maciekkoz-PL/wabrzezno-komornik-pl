@@ -25,3 +25,7 @@
 /dokumenty/*.pdf
   Content-Type: application/pdf
   Cache-Control: public, max-age=604800
+
+/kancelaria.vcf
+  Content-Type: text/vcard; charset=utf-8
+  Content-Disposition: inline; filename="kancelaria.vcf"

@@ -36,7 +36,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="./assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="./styles.css?v=30">
+  <link rel="stylesheet" href="./styles.css?v=31">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -346,15 +346,15 @@
       <div class="hero__upper">
         <div class="container hero__upper-inner">
           <div class="hero__copy">
-            <h1 class="hero__title" aria-label="Komornik Sądowy Karolina Pokora-Urbańska — Wąbrzeźno">
-              <span>Komornik Sądowy </span>
-              <span>Karolina Pokora-Urbańska </span>
-              <span>— Wąbrzeźno</span>
+            <h1 class="hero__title">
+              <span class="hero__role">Komornik Sądowy przy Sądzie Rejonowym w&nbsp;Wąbrzeźnie</span>
+              Karolina Pokora-Urbańska
             </h1>
-            <p class="hero__office-sub">przy Sądzie Rejonowym w&nbsp;Wąbrzeźnie · Kancelaria Komornicza nr&nbsp;II w&nbsp;Wąbrzeźnie</p>
-            <p class="hero__lead">
-              Prowadzenie postępowań egzekucyjnych i&nbsp;zabezpieczających, egzekucja świadczeń alimentacyjnych oraz osobiste doręczanie korespondencji sądowej na terenie Wąbrzeźna i&nbsp;okolicznych gmin.
-            </p>
+            <p class="hero__office-sub">Kancelaria Komornicza nr&nbsp;II w&nbsp;Wąbrzeźnie</p>
+            <nav class="hero-shortcuts" aria-label="Na skróty">
+              <a href="#sprawy">Sprawy i wnioski</a>
+              <a href="#godziny">Godziny przyjęć</a>
+            </nav>
           </div>
         </div>
 
@@ -380,12 +380,10 @@
                   <span class="tabular">tel. <a href="tel:+48798604934">+48 798 604 934</a></span>
                   <span><span class="nowrap">e-mail</span>: <a href="mailto:wabrzezno2@komornik.pl">wabrzezno2@komornik.pl</a></span>
                 </div>
-                <span class="plinth-note tabular" translate="no">NIP: 8291658517 · REGON: 389986471</span>
-                <span>ePUAP: <span translate="no">/KS_SR_Wabrzezno/domyslna</span></span>
-              </div>
-            </div>
-            <div class="plinth-footer">
-              <button
+                <details class="office-data">
+                  <summary>ePUAP, EPU i dane urzędowe</summary>
+                  <p translate="no">NIP 8291658517 · REGON 389986471<br>ID EPU 3142<br>ePUAP /KS_SR_Wabrzezno/domyslna</p>
+                  <button
                 type="button"
                 class="copy-btn copy-btn--brass"
                 data-copy="/KS_SR_Wabrzezno/domyslna"
@@ -395,7 +393,11 @@
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                 <span class="copy-btn__label">Kopiuj ePUAP</span>
               </button>
-              <span class="plinth-note tabular" translate="no">ID EPU: 3142</span>
+                </details>
+              </div>
+            </div>
+            <div class="plinth-footer">
+              <a class="copy-btn copy-btn--brass save-contact" href="/kancelaria.vcf"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v16H3zM15 10h3m-3 4h3M11 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0ZM5 17c0-5 7-5 7 0"/></svg> Zapisz kontakt</a>
             </div>
           </div>
 
@@ -408,7 +410,7 @@
                 <div class="plinth-iban-row">
                   <span class="plinth-iban tabular" translate="no">22 2490 0005 0000 4600 4050 1895</span>
                 </div>
-                <span class="plinth-note">Tytuł przelewu zależy od celu wpłaty</span>
+                <span class="plinth-note">Jak opisać przelew?</span>
                 <span class="payment-links"><a href="./dla-dluznika/#wplata">Spłata długu</a> · <a href="./doreczenie-korespondencji/#oplata">Doręczenie</a> · <a href="./licytacje/#rekojmia-heading">Rękojmia</a></span>
               </div>
             </div>
@@ -423,6 +425,7 @@
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                 <span class="copy-btn__label">Kopiuj numer konta</span>
               </button>
+              <button type="button" class="title-open" data-transfer="" aria-haspopup="dialog" hidden>Ułóż tytuł przelewu</button>
             </div>
           </div>
 
@@ -437,7 +440,7 @@
                   <dt>Wtorek – Piątek</dt>
                   <dd>8:30 – 15:15</dd>
                 </dl>
-                <a class="directions" href="#mapa">Zobacz mapę dojazdu</a>
+                <a class="directions" href="#mapa">Adres i mapa dojazdu</a>
               </div>
             </div>
             <div class="plinth-footer">
@@ -454,36 +457,41 @@
         <div class="section__header">
           <div>
             <h2 class="section__title" id="sprawy-heading">Sprawy i&nbsp;dokumenty</h2>
-            <p class="section__subtitle">Wybierz temat, aby sprawdzić wymagane dokumenty, opłaty i&nbsp;wzory wniosków.</p>
+
           </div>
         </div>
+        <search class="office-search" hidden>
+          <label for="find"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0ZM15 15l6 6"/></svg><span class="sr-only">Szukaj w serwisie i wykazie miejscowości</span></label>
+          <input type="search" id="find" placeholder="Temat lub miejscowość" autocomplete="off" spellcheck="false" maxlength="90" aria-controls="matches">
+          <div id="matches" aria-live="polite"></div>
+        </search>
         <ul class="topic-index">
           <li><a class="topic-link" href="./dla-wierzyciela/">
-              <span class="topic-link__text"><span class="topic-link__title">Dla wierzyciela</span><span class="topic-link__desc">Wniosek egzekucyjny, wybór komornika i&nbsp;koszty postępowania</span></span>
+              <svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4H4v16h16v-7M9 15l1-4L19 2l3 3-9 9zM17 4l3 3"/></svg><span class="topic-link__text"><span class="topic-link__title">Jak wszcząć egzekucję?</span><span class="topic-link__desc">Wniosek wierzyciela, dokumenty i koszty</span></span>
               <svg class="topic-link__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
             </a></li>
           <li><a class="topic-link" href="./dla-dluznika/">
-              <span class="topic-link__text"><span class="topic-link__title">Dla dłużnika</span><span class="topic-link__desc">Numer konta do wpłat, kwota wolna od zajęcia i&nbsp;wykaz majątku</span></span>
+              <svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h20v14H2zM2 6l10 8L22 6"/></svg><span class="topic-link__text"><span class="topic-link__title">Mam pismo od komornika</span><span class="topic-link__desc">Spłata, zajęcie konta i wykaz majątku</span></span>
               <svg class="topic-link__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
             </a></li>
           <li><a class="topic-link" href="./alimenty/">
-              <span class="topic-link__text"><span class="topic-link__title">Egzekucja alimentów</span><span class="topic-link__desc">Bez kosztów dla wierzyciela, zaświadczenie do Funduszu Alimentacyjnego</span></span>
+              <svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21 3 12C-2 5 7 0 12 6c5-6 14-1 9 6z"/></svg><span class="topic-link__text"><span class="topic-link__title">Jak odzyskać alimenty?</span><span class="topic-link__desc">Wniosek i zaświadczenie do Funduszu Alimentacyjnego</span></span>
               <svg class="topic-link__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
             </a></li>
           <li><a class="topic-link" href="./doreczenie-korespondencji/">
-              <span class="topic-link__text"><span class="topic-link__title">Doręczenie korespondencji</span><span class="topic-link__desc">Osobiste doręczenie pism sądowych (60&nbsp;zł) i&nbsp;ustalenie adresu (40&nbsp;zł)</span></span>
+              <svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10 22 2l-8 20-3-9zM11 13 22 2"/></svg><span class="topic-link__text"><span class="topic-link__title">Jak zlecić doręczenie pisma?</span><span class="topic-link__desc">Opłaty, załączniki i ustalenie adresu</span></span>
               <svg class="topic-link__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
             </a></li>
           <li><a class="topic-link" href="./wzory-pism/">
-              <span class="topic-link__text"><span class="topic-link__title">Wzory pism</span><span class="topic-link__desc">Trzy wnioski do pobrania w&nbsp;formatach ODT, DOCX i&nbsp;PDF</span></span>
+              <svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg><span class="topic-link__text"><span class="topic-link__title">Pobierz i wypełnij wniosek</span><span class="topic-link__desc">Formularze PDF, DOCX i ODT</span></span>
               <svg class="topic-link__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
             </a></li>
           <li><a class="topic-link" href="./licytacje/">
-              <span class="topic-link__text"><span class="topic-link__title">Licytacje komornicze</span><span class="topic-link__desc">Obwieszczenia o&nbsp;licytacjach, rękojmia i&nbsp;udział w&nbsp;<span class="nowrap">e-licytacji</span></span></span>
+              <svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l3-3 10 10-3 3zM6 7l4-4M16 17l6-6M13 10 3 20M12 21h10"/></svg><span class="topic-link__text"><span class="topic-link__title">Sprawdź aktualne licytacje</span><span class="topic-link__desc">Ogłoszenia kancelarii, rękojmia i udział w przetargu</span></span>
               <svg class="topic-link__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
             </a></li>
-          <li class="topic-index__wide"><a class="topic-link" href="./kancelaria/">
-              <span class="topic-link__text"><span class="topic-link__title">O&nbsp;kancelarii, właściwość i&nbsp;RODO</span><span class="topic-link__desc">Wąbrzeźno, Radzyń Chełmiński, Dębowa Łąka, Książki, Płużnica, Ryńsk oraz dane instytucjonalne</span></span>
+          <li class="topic-index__wide"><a class="topic-link" href="./kancelaria/#wykaz-miejscowosci">
+              <svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg><span class="topic-link__text"><span class="topic-link__title">Sprawdź właściwość kancelarii</span><span class="topic-link__desc">Wykaz miejscowości, informacje o kancelarii i RODO</span></span>
               <svg class="topic-link__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
             </a></li>
         </ul>
@@ -565,7 +573,7 @@
     <section class="section" id="mapa" aria-labelledby="mapa-heading">
       <div class="container">
         <div class="section__header section__header--inline">
-          <h2 class="section__title" id="mapa-heading">Dojazd i&nbsp;mapa</h2>
+          <div><h2 class="section__title" id="mapa-heading">Dojazd i&nbsp;mapa</h2><p class="access-note">ul. Pułaskiego 3/1, Wąbrzeźno. Wejście z ulicy na parter, bez schodów.</p></div>
           <a class="btn btn--brass btn--compact btn--maps" href="https://maps.app.goo.gl/shc6ti2JzGJ9Pe187" target="_blank" rel="noopener noreferrer" aria-label="Wyznacz trasę w Google Maps (otwiera się w nowej karcie)">
             <span class="btn--maps__long">Wyznacz trasę w&nbsp;Google Maps</span>
             <span class="btn--maps__short" aria-hidden="true">Trasa w&nbsp;Google Maps</span>
@@ -658,8 +666,14 @@
   </footer>
 
   <!-- Accessible live region for clipboard copy confirmation -->
+  <nav class="mobile-actions" aria-label="Szybkie działania" hidden>
+    <a href="tel:+48798604934"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2z"/></svg>Zadzwoń</a>
+    <a href="https://maps.app.goo.gl/shc6ti2JzGJ9Pe187"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Dojazd</a>
+    <a href="/wzory-pism/"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>Wnioski</a>
+    <a href="/#rachunek"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l10-6 10 6H2zM5 11v7m5-7v7m4-7v7m5-7v7M2 21h20"/></svg>Wpłata</a>
+  </nav>
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="./app.js?v=29" defer></script>
+  <script src="./app.js?v=30" defer></script>
 </body>
 </html>

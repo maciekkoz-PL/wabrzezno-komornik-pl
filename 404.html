@@ -36,7 +36,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="/assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="/styles.css?v=30">
+  <link rel="stylesheet" href="/styles.css?v=31">
 
 </head>
 <body>
@@ -232,8 +232,14 @@
   </footer>
 
   <!-- Accessible live region for clipboard copy confirmation -->
+  <nav class="mobile-actions" aria-label="Szybkie działania" hidden>
+    <a href="tel:+48798604934"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2z"/></svg>Zadzwoń</a>
+    <a href="https://maps.app.goo.gl/shc6ti2JzGJ9Pe187"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Dojazd</a>
+    <a href="/wzory-pism/"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>Wnioski</a>
+    <a href="/#rachunek"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l10-6 10 6H2zM5 11v7m5-7v7m4-7v7m5-7v7M2 21h20"/></svg>Wpłata</a>
+  </nav>
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="/app.js?v=29" defer></script>
+  <script src="/app.js?v=30" defer></script>
 </body>
 </html>

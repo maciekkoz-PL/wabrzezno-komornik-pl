@@ -36,7 +36,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=30">
+  <link rel="stylesheet" href="../styles.css?v=31">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -275,6 +275,7 @@
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                   <span class="copy-btn__label">Kopiuj numer konta</span>
                 </button>
+              <button type="button" class="title-open" data-transfer="debt" aria-haspopup="dialog" hidden>Ułóż tytuł przelewu</button>
                   </div>
                 </li>
                 <li class="inset-list__item">
@@ -349,7 +350,7 @@
           </div>
         </div>
         <div class="faq-grid">
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-1">
               <summary class="faq-item__summary">
                 <span>Jak opisać przelew przy spłacie zadłużenia u&nbsp;komornika?</span>
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
@@ -358,7 +359,7 @@
                 Wpłatę należy przelać na rachunek Alior Bank S.A.: <strong class="tabular" translate="no">22 2490 0005 0000 4600 4050 1895</strong>. W&nbsp;tytule przelewu trzeba wpisać imię i&nbsp;nazwisko dłużnika (lub nazwę firmy) oraz dokładną sygnaturę akt sprawy (np. Km, Kmp albo Kms).
               </div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-2">
               <summary class="faq-item__summary">
                 <span>Czy komornik może zająć świadczenie 800+ lub kwotę wolną na koncie?</span>
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
@@ -367,7 +368,7 @@
                 Nie — w&nbsp;każdym miesiącu przysługuje kwota wolna od zajęcia równa 75% minimalnego wynagrodzenia za pracę (z&nbsp;wyjątkiem egzekucji alimentów). Świadczenia wychowawcze 800+ oraz świadczenia z&nbsp;pomocy społecznej nie podlegają egzekucji z&nbsp;mocy art. 833 § 6 k.p.c.
               </div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-3">
               <summary class="faq-item__summary">
                 <span>Ile komornik może zabrać z&nbsp;wynagrodzenia za pracę lub emerytury?</span>
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
@@ -376,7 +377,7 @@
                 Przy egzekucji zwykłych należności z&nbsp;umowy o&nbsp;pracę komornik może zająć do 50% wynagrodzenia, jednak wolna od potrąceń pozostaje kwota minimalnego wynagrodzenia za pracę (po odliczeniu składek i&nbsp;podatku). Przy egzekucji alimentów zajęciu podlega do 60% wynagrodzenia bez kwoty wolnej. Z&nbsp;emerytury lub renty potrącenie wynosi co do zasady do 25% świadczenia (przy alimentach do 60%), z&nbsp;zachowaniem ustawowej kwoty wolnej.
               </div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-4">
               <summary class="faq-item__summary">
                 <span>Czy komornik może rozłożyć dług na raty i&nbsp;kiedy odblokuje konto po spłacie?</span>
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
@@ -385,7 +386,7 @@
                 Komornik jest związany wnioskiem wierzyciela i&nbsp;nie może samodzielnie umorzyć długu ani rozłożyć go na raty — zawarcie ugody lub spłata ratalna wymaga zgody wierzyciela. Po zaksięgowaniu pełnej spłaty zadłużenia wraz z&nbsp;kosztami egzekucyjnymi kancelaria niezwłocznie wysyła do banku zawiadomienie o&nbsp;uchyleniu zajęcia rachunku przez system OGNIVO.
               </div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-5">
               <summary class="faq-item__summary">
                 <span>Jak ustalić aktualne saldo zadłużenia lub uzyskać zaświadczenie o&nbsp;spłacie?</span>
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
@@ -394,15 +395,15 @@
                 Dokładne saldo na dzień wpłaty najlepiej potwierdzić telefonicznie (<a class="tabular" href="tel:+48798604934">+48 798 604 934</a>), mailowo (<a href="mailto:wabrzezno2@komornik.pl">wabrzezno2@komornik.pl</a>) lub przez ePUAP (/KS_SR_Wabrzezno/domyslna), podając sygnaturę akt sprawy. Aby uzyskać zaświadczenie, złóż w kancelarii wniosek ze wskazaniem sygnatury i informacji, którą ma potwierdzać dokument.
               </div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-6">
               <summary class="faq-item__summary"><span>Jak sprawdzić, który komornik zajął moje konto?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
               <div class="faq-item__body">Sprawdź zawiadomienie o zajęciu. Jeśli go nie masz, poproś bank o nazwę organu, który przesłał zajęcie, oraz sygnaturę sprawy. Przy kilku zajęciach sprawdź każde z osobna.</div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-7">
               <summary class="faq-item__summary"><span>Co zrobić, jeśli zajęcie objęło środki z 800+?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
               <div class="faq-item__body">Świadczenie wychowawcze jest wyłączone spod egzekucji (art. 833 § 6 k.p.c.). Zgłoś sprawę bankowi i komornikowi prowadzącemu postępowanie. Przygotuj sygnaturę oraz potwierdzenie wpływu z widocznym nadawcą i tytułem płatności.</div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-8">
               <summary class="faq-item__summary"><span>Co oznaczają skróty Km, Kmp i Kms?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
               <div class="faq-item__body">Km oznacza m.in. zwykłe sprawy egzekucyjne, Kmp dotyczy m.in. egzekucji alimentów, a Kms obejmuje m.in. egzekucję należności sądowych. W korespondencji przepisz całą sygnaturę z pisma, łącznie z numerem i rokiem.</div>
             </details>
@@ -477,8 +478,14 @@
   </footer>
 
   <!-- Accessible live region for clipboard copy confirmation -->
+  <nav class="mobile-actions" aria-label="Szybkie działania" hidden>
+    <a href="tel:+48798604934"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2z"/></svg>Zadzwoń</a>
+    <a href="https://maps.app.goo.gl/shc6ti2JzGJ9Pe187"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Dojazd</a>
+    <a href="/wzory-pism/"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>Wnioski</a>
+    <a href="/#rachunek"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l10-6 10 6H2zM5 11v7m5-7v7m4-7v7m5-7v7M2 21h20"/></svg>Wpłata</a>
+  </nav>
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=29" defer></script>
+  <script src="../app.js?v=30" defer></script>
 </body>
 </html>

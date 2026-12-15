@@ -397,3 +397,192 @@
   openDistrict();
   box.hidden = false;
 })();
+
+// Shortcuts appear only after scrolling, leaving room for the menu and keyboard.
+(() => {
+  const bar = document.querySelector('.mobile-actions');
+  if (!bar) return;
+  const refresh = () => { bar.hidden = window.scrollY < 70 && !bar.matches(':focus-within'); };
+  window.addEventListener('scroll', refresh, {passive: true});
+  window.addEventListener('pageshow', refresh);
+  bar.addEventListener('focusout', () => requestAnimationFrame(refresh));
+  refresh();
+})();
+
+(() => {
+  const select = document.getElementById('purpose');
+  if (!select) return;
+  const picker = select.closest('.form-picker');
+  const cards = [...document.querySelectorAll('#forms .doc-row')];
+  function filter() {
+    for (const card of cards) card.hidden = !!select.value && select.value !== card.id;
+    picker.querySelector('[role=status]').textContent = select.value
+      ? cards.find(card => !card.hidden).querySelector('h2').textContent
+      : 'Widoczne są wszystkie wnioski.';
+  }
+  function followLink() {
+    const target = cards.find(card => '#' + card.id === location.hash);
+    select.value = target?.id || '';
+    filter();
+    if (target) picker.scrollIntoView({block: 'start'});
+  }
+  select.addEventListener('change', () => {
+    filter();
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  });
+  picker.hidden = false;
+  window.addEventListener('hashchange', followLink);
+  followLink();
+})();
+
+// Static, same-origin index. The query stays in the input and is never part of a URL.
+(() => {
+  const search = document.getElementById('find');
+  if (!search) return;
+  const matches = document.getElementById('matches');
+  const plain = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ł','l').replace(/[^a-z0-9]+/g,' ').trim();
+  let index;
+  function show() {
+    matches.replaceChildren();
+    const q = plain(search.value);
+    if (!q) return;
+    if (q.length < 2) { matches.textContent = 'Wpisz co najmniej dwa znaki.'; return; }
+    if (!index) { matches.textContent = 'Wczytuję wykaz…'; return; }
+    const terms = q.split(' ');
+    const found = index.filter(row => terms.every(word => row.text.includes(word)));
+    if (!found.length) {
+      matches.textContent = 'Brak wyników. Sprawdź pisownię lub skontaktuj się z kancelarią.';
+      return;
+    }
+    const score = row => row.name === q ? 4 : row.name.startsWith(q) ? 3 : row.name.includes(q) ? 2 : 1;
+    found.sort((a,b) => score(b) - score(a));
+    const list = document.createElement('ul');
+    for (const row of found.slice(0,8)) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.textContent = row.title;
+      link.href = row.path;
+      item.append(link);
+      list.append(item);
+    }
+    matches.append(list);
+    if (found.slice(0,8).some(row => row.district)) matches.append('Właściwość kancelarii zależy też od rodzaju sprawy.');
+    if (found.length > 8) matches.append(' Doprecyzuj zapytanie, aby zawęzić wyniki.');
+  }
+  let loading = false;
+  async function load() {
+    if (index || loading) return;
+    loading = true;
+    try {
+      const response = await fetch('/assets/szukaj.json?v=1');
+      if (!response.ok) throw Error();
+      index = (await response.json()).map(([title,path,content,district]) =>
+        ({title,path,district,name:plain(district ? title.split(' — ')[0] : title),text:plain(district ? title.split(' — ')[0] : title+' '+content)}));
+      show();
+    } catch {
+      matches.textContent = 'Nie udało się pobrać wykazu. Skorzystaj z tematów poniżej.';
+    } finally { loading = false; }
+  }
+  search.addEventListener('focus',load);
+  search.addEventListener('input', () => { show(); load(); });
+  search.closest('search').hidden = false;
+})();
+
+// Local transfer reference only. No form submission, web storage or URL parameters.
+(() => {
+  const open = document.querySelector('[data-transfer]');
+  if (!open || typeof HTMLDialogElement === 'undefined') return;
+  const dialog = document.createElement('dialog');
+  dialog.className = 'transfer';
+  dialog.setAttribute('aria-labelledby','transfer-title');
+  dialog.innerHTML = `
+    <div class="transfer-head">
+      <h2 id="transfer-title">Tytuł przelewu</h2>
+      <button type="button" aria-label="Zamknij i wyczyść dane">✕</button>
+    </div>
+    <p>Wpisane dane pozostają w tej karcie. Zamknięcie okna wyczyści pola.</p>
+    <label>Cel wpłaty
+      <select id="transfer-kind">
+        <option value="">Wybierz cel</option>
+        <option value="debt">Spłata zadłużenia</option>
+        <option value="delivery">Doręczenie korespondencji</option>
+        <option value="deposit">Rękojmia za udział w licytacji</option>
+      </select>
+    </label>
+    <div class="transfer-fields" hidden>
+      <label><span></span><input autocomplete="off" spellcheck="false" maxlength="140" required></label>
+      <label><span></span><input autocomplete="off" spellcheck="false" maxlength="60" required></label>
+      <label hidden>Numer obwieszczenia<input autocomplete="off" spellcheck="false" maxlength="60"></label>
+      <p class="transfer-note"></p>
+      <div class="transfer-result" hidden>
+        <strong>Proponowany tytuł</strong>
+        <output></output>
+        <button type="button" class="btn btn--primary">Kopiuj tytuł</button>
+        <p role="status"></p>
+      </div>
+    </div>`;
+  if (!dialog.showModal) return;
+  document.body.append(dialog);
+  const fields = dialog.querySelector('.transfer-fields');
+  const kind = dialog.querySelector('select');
+  const [person, file, notice] = dialog.querySelectorAll('input');
+  const result = dialog.querySelector('.transfer-result');
+  const title = result.querySelector('output');
+  const status = result.querySelector('[role=status]');
+  const names = {
+    debt: 'Imię i nazwisko dłużnika lub nazwa firmy',
+    delivery: 'Imię i nazwisko powoda',
+    deposit: 'Imię i nazwisko lub nazwa licytanta'
+  };
+  function update() {
+    const values = [person,file,notice].filter(el => el.required).map(el => el.value.trim().replace(/\s+/g,' '));
+    if (notice.required) values.push(values.shift());
+    title.textContent = values.every(Boolean) ? values.join(', ') : '';
+    result.hidden = !title.textContent;
+    status.textContent = '';
+  }
+  function reset() {
+    for (const input of [person,file,notice]) input.value = '';
+    fields.hidden = !kind.value;
+    person.previousElementSibling.textContent = names[kind.value] || '';
+    file.previousElementSibling.textContent = kind.value === 'delivery' ? 'Sygnatura akt sądowych' : 'Sygnatura akt sprawy';
+    notice.required = kind.value === 'deposit';
+    notice.parentElement.hidden = !notice.required;
+    fields.querySelector('.transfer-note').textContent = notice.required
+      ? 'Porównaj tytuł i numer rachunku z obwieszczeniem. W razie różnic zastosuj instrukcję z obwieszczenia.'
+      : 'Przed wpłatą porównaj dane z otrzymanym pismem.';
+    update();
+  }
+  kind.addEventListener('change', reset);
+  fields.addEventListener('input', update);
+  result.querySelector('button').addEventListener('click', async () => {
+    if (!title.textContent) return;
+    try {
+      await navigator.clipboard.writeText(title.textContent);
+      status.textContent = 'Skopiowano tytuł przelewu.';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(title);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      status.textContent = 'Skopiuj zaznaczony tekst ręcznie.';
+    }
+  });
+  open.addEventListener('click', () => {
+    kind.value = open.dataset.transfer;
+    reset();
+    dialog.showModal();
+    (kind.value ? person : kind).focus();
+  });
+  dialog.querySelector('.transfer-head button').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => { kind.value = ''; reset(); open.focus({preventScroll:true}); });
+  window.addEventListener('pagehide', () => { reset(); if (dialog.open) dialog.close(); });
+  open.hidden = false;
+})();
+
+function revealQuestion() {
+  const item = document.getElementById(location.hash.slice(1));
+  if (item?.matches('details[id^="pytanie-"]')) item.open = true;
+}
+window.addEventListener('hashchange', revealQuestion);
+revealQuestion();

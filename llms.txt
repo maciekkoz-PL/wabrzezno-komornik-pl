@@ -28,6 +28,8 @@ Ostatnia aktualizacja: 2026-12-15
 - **Doręczenie:** imię i nazwisko powoda oraz sygnatura akt sądowych.
 - **Rękojmia:** imię i nazwisko lub nazwa licytanta, sygnatura akt i numer obwieszczenia. Sprawdź szczegóły w obwieszczeniu.
 
+[Zapisz kontakt kancelarii (vCard)](https://wabrzezno-komornik.pl/kancelaria.vcf)
+
 ## Godziny pracy i przyjęcia interesantów
 
 - **Poniedziałek:** 8:30 – 17:00
@@ -100,9 +102,9 @@ Ponadto wierzyciel ma prawo wyboru komornika na obszarze właściwości Sądu Ap
 ## Źródła i dokumenty
 
 - [Wykaz komorników Sądu Rejonowego w Wąbrzeźnie](https://wabrzezno.sr.gov.pl/komornicy,m,m2,3,26)
-- [Nieruchomości w portalu KRK](https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=REAL_ESTATE)
-- [Ruchomości w portalu KRK](https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=MOVABLE)
-- Obie wyszukiwarki obejmują całą Polskę. Terminy i warunki wpłaty rękojmi należy sprawdzić w obwieszczeniu.
+- [Nieruchomości w portalu KRK](https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=REAL_ESTATE&officeId=6d3d3c61-e4de-4d9d-a4b5-95b6e56f8679&districtCourtId=94df55b3-8034-4bab-b17b-ad7f86726344&regionalCourtId=8d126c4b-a05f-41ee-8bb4-33671b0dbb5d&appealCourtId=8e55ef65-2812-44a5-8df1-de886e4d890a&joinable=true)
+- [Ruchomości w portalu KRK](https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=MOVABLE&officeId=6d3d3c61-e4de-4d9d-a4b5-95b6e56f8679&districtCourtId=94df55b3-8034-4bab-b17b-ad7f86726344&regionalCourtId=8d126c4b-a05f-41ee-8bb4-33671b0dbb5d&appealCourtId=8e55ef65-2812-44a5-8df1-de886e4d890a&joinable=true)
+- Oba linki prowadzą do licytacji Kancelarii nr II w Wąbrzeźnie, w których można jeszcze wziąć udział. Terminy i warunki wpłaty rękojmi należy sprawdzić w obwieszczeniu.
 - [Wnioski w formatach PDF, DOCX i ODT](https://wabrzezno-komornik.pl/wzory-pism/). PDF można wypełnić na urządzeniu, wydrukować i podpisać odręcznie.
 - [Kodeks postępowania cywilnego](https://eli.gov.pl/eli/DU/1964/296/ogl)
 - [Ustawa o komornikach sądowych](https://eli.gov.pl/eli/DU/2018/771/ogl)

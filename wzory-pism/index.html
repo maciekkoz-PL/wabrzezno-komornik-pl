@@ -36,7 +36,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=30">
+  <link rel="stylesheet" href="../styles.css?v=31">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -285,8 +285,17 @@
 
     <section class="section page-content" aria-label="Wzory pism">
       <div class="container">
-        <nav class="related-links" aria-label="Wybierz rodzaj wniosku"><a href="#egzekucja">Egzekucja należności</a> · <a href="#alimenty">Alimenty</a> · <a href="#doreczenie">Doręczenie pism</a></nav>
-        <div class="doc-list" role="list">
+        <div class="form-picker" hidden>
+          <label for="purpose">Co chcesz zrobić?</label>
+          <select id="purpose" aria-controls="forms">
+            <option value="">Pokaż wszystkie wnioski</option>
+            <option value="egzekucja">Odzyskać należność inną niż alimenty</option>
+            <option value="alimenty">Wyegzekwować alimenty</option>
+            <option value="doreczenie">Zlecić doręczenie pisma sądowego</option>
+          </select>
+          <span class="sr-only" role="status"></span>
+        </div>
+        <div class="doc-list" id="forms" role="list">
           <article id="egzekucja" class="doc-row" role="listitem">
             <div>
               <h2 class="doc-row__title">Wniosek o&nbsp;wszczęcie egzekucji</h2>
@@ -294,7 +303,7 @@
               <p class="doc-row__guide">Instrukcja: <a href="../dla-wierzyciela/">Dla wierzyciela</a></p>
             </div>
             <div class="doc-row__meta doc-actions">
-              <a aria-label="Pobierz PDF — wniosek o wszczęcie egzekucji" class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-wszczecie-egzekucji.pdf?v=25" download="wniosek-o-wszczecie-egzekucji.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz PDF</a>
+              <a aria-label="Pobierz PDF — wniosek o wszczęcie egzekucji" class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-wszczecie-egzekucji.pdf?v=26" download="wniosek-o-wszczecie-egzekucji.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz PDF</a>
               <a aria-label="DOCX — wniosek o wszczęcie egzekucji" class="btn btn--soft btn--compact" href="../dokumenty/wniosek-o-wszczecie-egzekucji.docx" download="wniosek-o-wszczecie-egzekucji.docx"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>DOCX</a>
               <a aria-label="ODT — wniosek o wszczęcie egzekucji" class="btn btn--soft btn--compact" href="../dokumenty/wniosek-o-wszczecie-egzekucji.odt" download="wniosek-o-wszczecie-egzekucji.odt"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>ODT</a>
             </div>
@@ -307,7 +316,7 @@
               <p class="doc-row__guide">Instrukcja: <a href="../alimenty/">Egzekucja alimentów</a></p>
             </div>
             <div class="doc-row__meta doc-actions">
-              <a aria-label="Pobierz PDF — wniosek o egzekucję alimentów" class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.pdf?v=25" download="wniosek-o-wszczecie-egzekucji-alimenty.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz PDF</a>
+              <a aria-label="Pobierz PDF — wniosek o egzekucję alimentów" class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.pdf?v=26" download="wniosek-o-wszczecie-egzekucji-alimenty.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz PDF</a>
               <a aria-label="DOCX — wniosek o egzekucję alimentów" class="btn btn--soft btn--compact" href="../dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.docx" download="wniosek-o-wszczecie-egzekucji-alimenty.docx"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>DOCX</a>
               <a aria-label="ODT — wniosek o egzekucję alimentów" class="btn btn--soft btn--compact" href="../dokumenty/wniosek-o-wszczecie-egzekucji-alimenty.odt" download="wniosek-o-wszczecie-egzekucji-alimenty.odt"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>ODT</a>
             </div>
@@ -320,7 +329,7 @@
               <p class="doc-row__guide">Instrukcja: <a href="../doreczenie-korespondencji/">Doręczenie korespondencji</a></p>
             </div>
             <div class="doc-row__meta doc-actions">
-              <a aria-label="Pobierz PDF — wniosek o doręczenie" class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.pdf?v=25" download="wniosek-o-dokonanie-doreczenia.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz PDF</a>
+              <a aria-label="Pobierz PDF — wniosek o doręczenie" class="btn btn--primary btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.pdf?v=26" download="wniosek-o-dokonanie-doreczenia.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Pobierz PDF</a>
               <a aria-label="DOCX — wniosek o doręczenie" class="btn btn--soft btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.docx" download="wniosek-o-dokonanie-doreczenia.docx"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>DOCX</a>
               <a aria-label="ODT — wniosek o doręczenie" class="btn btn--soft btn--compact" href="../dokumenty/wniosek-o-dokonanie-doreczenia.odt" download="wniosek-o-dokonanie-doreczenia.odt"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>ODT</a>
             </div>
@@ -409,8 +418,14 @@
   </footer>
 
   <!-- Accessible live region for clipboard copy confirmation -->
+  <nav class="mobile-actions" aria-label="Szybkie działania" hidden>
+    <a href="tel:+48798604934"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2z"/></svg>Zadzwoń</a>
+    <a href="https://maps.app.goo.gl/shc6ti2JzGJ9Pe187"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Dojazd</a>
+    <a href="/wzory-pism/"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>Wnioski</a>
+    <a href="/#rachunek"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l10-6 10 6H2zM5 11v7m5-7v7m4-7v7m5-7v7M2 21h20"/></svg>Wpłata</a>
+  </nav>
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=29" defer></script>
+  <script src="../app.js?v=30" defer></script>
 </body>
 </html>

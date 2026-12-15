@@ -36,7 +36,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=30">
+  <link rel="stylesheet" href="../styles.css?v=31">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -248,18 +248,18 @@
     <section class="section page-content" aria-label="Licytacje komornicze">
       <div class="container">
         <div class="auction-guide">
-          <h2>Jak znaleźć licytacje w Wąbrzeźnie i okolicy?</h2>
-          <p>Wybierz rodzaj przedmiotu w portalu Krajowej Rady Komorniczej. Oba wykazy obejmują całą Polskę. Zawęź wyniki do województwa kujawsko-pomorskiego i sprawdź miejscowość podaną w ogłoszeniu.</p>
-          <p><a href="https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=REAL_ESTATE">Nieruchomości</a> — przy działkach, domach i lokalach sprawdź położenie, opis, sumę oszacowania oraz termin oględzin.</p>
-          <p><a href="https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=MOVABLE">Ruchomości</a> — przy pojazdach i sprzęcie zwróć uwagę na miejsce oględzin, stan przedmiotu i zasady odbioru.</p>
-          <p>Jeśli szukasz ogłoszeń tej kancelarii, w obwieszczeniu sprawdź nazwisko komornika (Karolina Pokora-Urbańska), numer kancelarii (II) i sygnaturę. Miejsce położenia przedmiotu może różnić się od siedziby kancelarii.</p>
+          <h2>Aktualne licytacje kancelarii nr&nbsp;II</h2>
+          <p>Wybierz kategorię. Portal Krajowej Rady Komorniczej pokaże tylko licytacje tej kancelarii, w których można jeszcze wziąć udział.</p>
+          <div class="auction-choices">
+            <a class="btn btn--primary" href="https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=REAL_ESTATE&amp;officeId=6d3d3c61-e4de-4d9d-a4b5-95b6e56f8679&amp;districtCourtId=94df55b3-8034-4bab-b17b-ad7f86726344&amp;regionalCourtId=8d126c4b-a05f-41ee-8bb4-33671b0dbb5d&amp;appealCourtId=8e55ef65-2812-44a5-8df1-de886e4d890a&amp;joinable=true">Nieruchomości</a>
+            <a class="btn btn--primary" href="https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=MOVABLE&amp;officeId=6d3d3c61-e4de-4d9d-a4b5-95b6e56f8679&amp;districtCourtId=94df55b3-8034-4bab-b17b-ad7f86726344&amp;regionalCourtId=8d126c4b-a05f-41ee-8bb4-33671b0dbb5d&amp;appealCourtId=8e55ef65-2812-44a5-8df1-de886e4d890a&amp;joinable=true">Ruchomości</a>
+          </div>
+          <p>Jeśli lista jest pusta, w tej kategorii nie ma wyników dla wybranych filtrów. Przed wpłatą sprawdź termin, dane kancelarii i warunki w obwieszczeniu.</p>
         </div>
         <div class="auction-band">
           <div>
-            <h2>Portal obwieszczeń Krajowej Rady Komorniczej</h2>
-            <p>
-              Aktualne obwieszczenia o&nbsp;licytacjach nieruchomości i&nbsp;ruchomości prowadzonych przez Kancelarię Komorniczą nr&nbsp;II w&nbsp;Wąbrzeźnie publikowane są na bieżąco w&nbsp;oficjalnym Portalu Obwieszczeń i&nbsp;Licytacji Komorniczych Krajowej Rady Komorniczej.
-            </p>
+            <h2>Wszystkie obwieszczenia w Polsce</h2>
+            <p>W portalu możesz też wyszukać ogłoszenia innych kancelarii według miejscowości, rodzaju przedmiotu lub daty.</p>
             <a class="btn btn--brass" href="https://licytacje.komornik.pl/" target="_blank" rel="noopener noreferrer">
               Otwórz portal licytacje.komornik.pl<span class="sr-only"> (otwiera się w&nbsp;nowej karcie)</span>
             </a>
@@ -315,6 +315,7 @@
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                   <span class="copy-btn__label">Kopiuj numer konta</span>
                 </button>
+              <button type="button" class="title-open" data-transfer="deposit" aria-haspopup="dialog" hidden>Ułóż tytuł przelewu</button>
                 </div>
               </li>
               <li class="inset-list__item">
@@ -332,7 +333,7 @@
             </div>
           </div>
           <div class="faq-grid">
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-1">
               <summary class="faq-item__summary">
                 <span>Ile wynosi rękojmia i&nbsp;do kiedy trzeba ją wpłacić na <span class="nowrap">e-licytację</span>?</span>
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
@@ -341,7 +342,7 @@
                 Przed wpłatą sprawdź warunki w obwieszczeniu. Jeśli rękojmia jest wymagana, wynosi co do zasady 10% sumy oszacowania. Przy e-licytacji środki muszą wpłynąć na rachunek komornika najpóźniej na 2 dni robocze przed rozpoczęciem przetargu. Liczy się dzień uznania rachunku komornika.
               </div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-2">
               <summary class="faq-item__summary">
                 <span>Jak założyć konto i&nbsp;zgłosić przystąpienie do licytacji elektronicznej?</span>
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
@@ -350,7 +351,7 @@
                 Warunkiem udziału jest utworzenie indywidualnego konta w&nbsp;systemie teleinformatycznym licytacje.komornik.pl, przystąpienie do wybranego przetargu najpóźniej na 2 dni robocze przed rozpoczęciem oraz terminowa wpłata rękojmi, jeśli jest wymagana.
               </div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-3">
               <summary class="faq-item__summary">
                 <span>Co dzieje się z&nbsp;rękojmią po zakończeniu licytacji?</span>
                 <span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
@@ -359,19 +360,19 @@
                 Licytantowi, którego oferta nie zostanie wybrana (brak przybicia), wpłacona rękojmia podlega niezwłocznemu zwrotowi na wskazany rachunek. Rękojmię zwycięzcy zalicza się na poczet ceny nabycia.
               </div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-4">
               <summary class="faq-item__summary"><span>Czy wystarczy zlecić przelew rękojmi w ostatnim dniu terminu?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
               <div class="faq-item__body">Przy e-licytacji liczy się uznanie rachunku komornika. Przelew zlecony w ostatnim dniu może dotrzeć po terminie. Sprawdź wymaganą kwotę, datę i sposób płatności w konkretnym obwieszczeniu.</div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-5">
               <summary class="faq-item__summary"><span>Gdzie sprawdzić miejsce i termin oględzin?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
               <div class="faq-item__body">Otwórz obwieszczenie dotyczące wybranego przedmiotu. Sprawdź opis, miejsce i warunki oględzin oraz ewentualne komunikaty o zmianie terminu lub odwołaniu licytacji.</div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-6">
               <summary class="faq-item__summary"><span>Jak sprawdzić, czy licytacja w Wąbrzeźnie jest nadal aktualna?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
               <div class="faq-item__body">Odszukaj ogłoszenie w <a href="https://licytacje.komornik.pl/">portalu Krajowej Rady Komorniczej</a>. Porównaj sygnaturę, przedmiot i termin. Przed wyjazdem lub wpłatą sprawdź komunikaty o zmianach. W razie wątpliwości skontaktuj się z kancelarią wskazaną w obwieszczeniu.</div>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" id="pytanie-7">
               <summary class="faq-item__summary"><span>Czy cena wywołania i suma oszacowania to ta sama kwota?</span><span class="faq-item__chevron" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
               <div class="faq-item__body">Suma oszacowania określa oszacowaną wartość przedmiotu. Cena wywołania to kwota, od której zaczyna się przetarg. Przy wpłacie <a href="#rekojmia">rękojmi</a> kieruj się kwotą i numerem rachunku z konkretnego obwieszczenia.</div>
             </details>
@@ -447,8 +448,14 @@
   </footer>
 
   <!-- Accessible live region for clipboard copy confirmation -->
+  <nav class="mobile-actions" aria-label="Szybkie działania" hidden>
+    <a href="tel:+48798604934"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2z"/></svg>Zadzwoń</a>
+    <a href="https://maps.app.goo.gl/shc6ti2JzGJ9Pe187"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Dojazd</a>
+    <a href="/wzory-pism/"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>Wnioski</a>
+    <a href="/#rachunek"><svg class="line-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l10-6 10 6H2zM5 11v7m5-7v7m4-7v7m5-7v7M2 21h20"/></svg>Wpłata</a>
+  </nav>
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=29" defer></script>
+  <script src="../app.js?v=30" defer></script>
 </body>
 </html>
