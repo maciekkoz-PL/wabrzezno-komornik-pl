@@ -474,7 +474,7 @@
     if (index || loading) return;
     loading = true;
     try {
-      const response = await fetch('/assets/szukaj.json?v=1');
+      const response = await fetch('/assets/szukaj.json?v=2');
       if (!response.ok) throw Error();
       index = (await response.json()).map(([title,path,content,district]) =>
         ({title,path,district,name:plain(district ? title.split(' — ')[0] : title),text:plain(district ? title.split(' — ')[0] : title+' '+content)}));
@@ -486,98 +486,6 @@
   search.addEventListener('focus',load);
   search.addEventListener('input', () => { show(); load(); });
   search.closest('search').hidden = false;
-})();
-
-// Local transfer reference only. No form submission, web storage or URL parameters.
-(() => {
-  const open = document.querySelector('[data-transfer]');
-  if (!open || typeof HTMLDialogElement === 'undefined') return;
-  const dialog = document.createElement('dialog');
-  dialog.className = 'transfer';
-  dialog.setAttribute('aria-labelledby','transfer-title');
-  dialog.innerHTML = `
-    <div class="transfer-head">
-      <h2 id="transfer-title">Tytuł przelewu</h2>
-      <button type="button" aria-label="Zamknij i wyczyść dane">✕</button>
-    </div>
-    <p>Wpisane dane pozostają w tej karcie. Zamknięcie okna wyczyści pola.</p>
-    <label>Cel wpłaty
-      <select id="transfer-kind">
-        <option value="">Wybierz cel</option>
-        <option value="debt">Spłata zadłużenia</option>
-        <option value="delivery">Doręczenie korespondencji</option>
-        <option value="deposit">Rękojmia za udział w licytacji</option>
-      </select>
-    </label>
-    <div class="transfer-fields" hidden>
-      <label><span></span><input autocomplete="off" spellcheck="false" maxlength="140" required></label>
-      <label><span></span><input autocomplete="off" spellcheck="false" maxlength="60" required></label>
-      <label hidden>Numer obwieszczenia<input autocomplete="off" spellcheck="false" maxlength="60"></label>
-      <p class="transfer-note"></p>
-      <div class="transfer-result" hidden>
-        <strong>Proponowany tytuł</strong>
-        <output></output>
-        <button type="button" class="btn btn--primary">Kopiuj tytuł</button>
-        <p role="status"></p>
-      </div>
-    </div>`;
-  if (!dialog.showModal) return;
-  document.body.append(dialog);
-  const fields = dialog.querySelector('.transfer-fields');
-  const kind = dialog.querySelector('select');
-  const [person, file, notice] = dialog.querySelectorAll('input');
-  const result = dialog.querySelector('.transfer-result');
-  const title = result.querySelector('output');
-  const status = result.querySelector('[role=status]');
-  const names = {
-    debt: 'Imię i nazwisko dłużnika lub nazwa firmy',
-    delivery: 'Imię i nazwisko powoda',
-    deposit: 'Imię i nazwisko lub nazwa licytanta'
-  };
-  function update() {
-    const values = [person,file,notice].filter(el => el.required).map(el => el.value.trim().replace(/\s+/g,' '));
-    if (notice.required) values.push(values.shift());
-    title.textContent = values.every(Boolean) ? values.join(', ') : '';
-    result.hidden = !title.textContent;
-    status.textContent = '';
-  }
-  function reset() {
-    for (const input of [person,file,notice]) input.value = '';
-    fields.hidden = !kind.value;
-    person.previousElementSibling.textContent = names[kind.value] || '';
-    file.previousElementSibling.textContent = kind.value === 'delivery' ? 'Sygnatura akt sądowych' : 'Sygnatura akt sprawy';
-    notice.required = kind.value === 'deposit';
-    notice.parentElement.hidden = !notice.required;
-    fields.querySelector('.transfer-note').textContent = notice.required
-      ? 'Porównaj tytuł i numer rachunku z obwieszczeniem. W razie różnic zastosuj instrukcję z obwieszczenia.'
-      : 'Przed wpłatą porównaj dane z otrzymanym pismem.';
-    update();
-  }
-  kind.addEventListener('change', reset);
-  fields.addEventListener('input', update);
-  result.querySelector('button').addEventListener('click', async () => {
-    if (!title.textContent) return;
-    try {
-      await navigator.clipboard.writeText(title.textContent);
-      status.textContent = 'Skopiowano tytuł przelewu.';
-    } catch {
-      const range = document.createRange();
-      range.selectNodeContents(title);
-      window.getSelection().removeAllRanges();
-      window.getSelection().addRange(range);
-      status.textContent = 'Skopiuj zaznaczony tekst ręcznie.';
-    }
-  });
-  open.addEventListener('click', () => {
-    kind.value = open.dataset.transfer;
-    reset();
-    dialog.showModal();
-    (kind.value ? person : kind).focus();
-  });
-  dialog.querySelector('.transfer-head button').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => { kind.value = ''; reset(); open.focus({preventScroll:true}); });
-  window.addEventListener('pagehide', () => { reset(); if (dialog.open) dialog.close(); });
-  open.hidden = false;
 })();
 
 function revealQuestion() {

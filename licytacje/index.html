@@ -36,7 +36,7 @@
 
   <!-- Typography: Cormorant Garamond + Plus Jakarta Sans (Full Polish Diacritics) -->
   <link rel="preload" as="image" href="../assets/hero-opt14-column.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=31">
+  <link rel="stylesheet" href="../styles.css?v=32">
 
   <!-- Structured Data (Schema.org for Google & AI Search / GEO) -->
   <script type="application/ld+json">
@@ -251,10 +251,11 @@
           <h2>Aktualne licytacje kancelarii nr&nbsp;II</h2>
           <p>Wybierz kategorię. Portal Krajowej Rady Komorniczej pokaże tylko licytacje tej kancelarii, w których można jeszcze wziąć udział.</p>
           <div class="auction-choices">
-            <a class="btn btn--primary" href="https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=REAL_ESTATE&amp;officeId=6d3d3c61-e4de-4d9d-a4b5-95b6e56f8679&amp;districtCourtId=94df55b3-8034-4bab-b17b-ad7f86726344&amp;regionalCourtId=8d126c4b-a05f-41ee-8bb4-33671b0dbb5d&amp;appealCourtId=8e55ef65-2812-44a5-8df1-de886e4d890a&amp;joinable=true">Nieruchomości</a>
-            <a class="btn btn--primary" href="https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=MOVABLE&amp;officeId=6d3d3c61-e4de-4d9d-a4b5-95b6e56f8679&amp;districtCourtId=94df55b3-8034-4bab-b17b-ad7f86726344&amp;regionalCourtId=8d126c4b-a05f-41ee-8bb4-33671b0dbb5d&amp;appealCourtId=8e55ef65-2812-44a5-8df1-de886e4d890a&amp;joinable=true">Ruchomości</a>
+            <a class="btn btn--primary" href="https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=REAL_ESTATE&amp;officeId=6d3d3c61-e4de-4d9d-a4b5-95b6e56f8679&amp;districtCourtId=94df55b3-8034-4bab-b17b-ad7f86726344&amp;regionalCourtId=8d126c4b-a05f-41ee-8bb4-33671b0dbb5d&amp;appealCourtId=8e55ef65-2812-44a5-8df1-de886e4d890a&amp;joinable=true">Nieruchomości (2)</a>
+            <a class="btn btn--primary" href="https://licytacje.komornik.pl/wyszukiwarka-licytacji?mainCategory=MOVABLE&amp;officeId=6d3d3c61-e4de-4d9d-a4b5-95b6e56f8679&amp;districtCourtId=94df55b3-8034-4bab-b17b-ad7f86726344&amp;regionalCourtId=8d126c4b-a05f-41ee-8bb4-33671b0dbb5d&amp;appealCourtId=8e55ef65-2812-44a5-8df1-de886e4d890a&amp;joinable=true">Ruchomości (0)</a>
           </div>
-          <p>Jeśli lista jest pusta, w tej kategorii nie ma wyników dla wybranych filtrów. Przed wpłatą sprawdź termin, dane kancelarii i warunki w obwieszczeniu.</p>
+          <p class="auction-date">Liczby według stanu na <time datetime="2026-12-15">15 grudnia 2026 r.</time> Aktualną listę sprawdzisz po wybraniu kategorii.</p>
+          <p>Przed wpłatą sprawdź termin, dane kancelarii i warunki w obwieszczeniu.</p>
         </div>
         <div class="auction-band">
           <div>
@@ -315,7 +316,6 @@
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                   <span class="copy-btn__label">Kopiuj numer konta</span>
                 </button>
-              <button type="button" class="title-open" data-transfer="deposit" aria-haspopup="dialog" hidden>Ułóż tytuł przelewu</button>
                 </div>
               </li>
               <li class="inset-list__item">
@@ -406,10 +406,6 @@
         <p class="map-modal__sub">ul.&nbsp;Pułaskiego&nbsp;3/1, 87-200 Wąbrzeźno — Karolina Pokora-Urbańska</p>
       </div>
       <div class="map-modal__header-actions">
-        <a class="btn btn--brass btn--compact" href="https://maps.app.goo.gl/shc6ti2JzGJ9Pe187" target="_blank" rel="noopener noreferrer" aria-label="Wyznacz trasę w Google Maps (otwiera się w nowej karcie)">
-          <span class="btn--maps__long">Wyznacz trasę w&nbsp;Google Maps</span>
-          <span class="btn--maps__short" aria-hidden="true">Trasa w&nbsp;Google Maps</span>
-        </a>
         <button type="button" id="close-map-modal" class="btn btn--primary btn--compact" aria-label="Zamknij powiększoną mapę">
           Zamknij mapę
         </button>
@@ -456,6 +452,6 @@
   </nav>
   <div id="copy-toast" class="toast" role="status" aria-live="polite" data-visible="false"></div>
 
-  <script src="../app.js?v=30" defer></script>
+  <script src="../app.js?v=31" defer></script>
 </body>
 </html>
