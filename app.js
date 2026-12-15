@@ -190,20 +190,9 @@
     const triggers = Array.from(document.querySelectorAll('#open-map-modal, [data-open-map-modal]'));
     if (!modal || !closeBtn || !triggers.length) return;
 
-    const frame = modal.querySelector('#map-modal-iframe');
-    const notice = modal.querySelector('.map-notice');
-    modal.querySelector('#load-map').addEventListener('click', () => {
-      frame.src = frame.dataset.src;
-      notice.hidden = true;
-      frame.hidden = false;
-      closeBtn.focus();
-    });
     let lastTrigger = null;
 
     function restoreFocus() {
-      frame.removeAttribute('src');
-      frame.hidden = true;
-      notice.hidden = false;
       if (lastTrigger && typeof lastTrigger.focus === 'function') {
         lastTrigger.focus();
       }
@@ -350,32 +339,6 @@
     });
   }
 
-  /* ------------------------------------------------------------------------
-     6. Mobile Collapsible Homepage FAQ Toggle ("Pokaż więcej pytań")
-     ------------------------------------------------------------------------ */
-  function initFaqToggle() {
-    const btn = document.getElementById('faq-toggle-btn');
-    const grid = document.getElementById('home-faq-grid');
-    if (!btn || !grid) return;
-
-    const labelNode = btn.querySelector('.faq-more-btn__label');
-    const hiddenCount = Math.max(0, grid.querySelectorAll('.faq-item').length - 3);
-    const collapsedLabel = hiddenCount > 0 ? `Pokaż więcej pytań (${hiddenCount})` : 'Pokaż więcej pytań';
-
-    btn.addEventListener('click', () => {
-      const next = grid.getAttribute('data-expanded') !== 'true';
-      grid.setAttribute('data-expanded', String(next));
-      btn.setAttribute('aria-expanded', String(next));
-      if (next) {
-        const firstNewQuestion = grid.querySelectorAll('.faq-item summary')[3];
-        firstNewQuestion?.focus();
-      }
-      if (labelNode) {
-        labelNode.textContent = next ? 'Pokaż mniej pytań' : collapsedLabel;
-      }
-    });
-  }
-
   document.addEventListener('DOMContentLoaded', () => {
     updateOfficeStatus();
     setInterval(updateOfficeStatus, 60000);
@@ -387,7 +350,6 @@
     initMapModal();
     initMobileNav();
     initTouchPressFeedback();
-    initFaqToggle();
   });
 })();
 

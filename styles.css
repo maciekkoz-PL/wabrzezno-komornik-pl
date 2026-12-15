@@ -388,6 +388,7 @@ sup {
   text-decoration: none;
   color: var(--ink-primary);
   min-height: 44px;
+  flex-shrink: 0;
 }
 
 .brand:hover {
@@ -412,6 +413,7 @@ sup {
   font-weight: 700;
   letter-spacing: -0.01em;
   color: var(--ink-primary);
+  white-space: nowrap;
 }
 
 .brand__sub {
@@ -1560,10 +1562,6 @@ sup {
   line-height: 1.55;
 }
 
-.faq-more-wrap {
-  display: none;
-}
-
 /* ==========================================================================
    6. Compact Wzory Pism + Licytacje Komornicze
    ========================================================================== */
@@ -1779,7 +1777,13 @@ sup {
   height: 100%;
 }
 
-
+.mini-map-box__iframe {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
 
 .mini-map-box__overlay {
   position: absolute;
@@ -2282,28 +2286,6 @@ html:has(dialog[open]) {
     line-height: 1.5;
   }
 
-  .faq-grid--collapsible:not([data-expanded="true"]) .faq-item:nth-child(n + 4) {
-    display: none;
-  }
-
-  .faq-more-wrap {
-    display: flex;
-    justify-content: center;
-    margin-top: 12px;
-  }
-
-  .faq-more-btn {
-    width: 100%;
-  }
-
-  .faq-more-btn svg {
-    transition: transform 200ms var(--ease-out-expo);
-  }
-
-  .faq-more-btn[aria-expanded="true"] svg {
-    transform: rotate(180deg);
-  }
-
   .mini-map-box {
     height: 185px;
   }
@@ -2365,6 +2347,10 @@ html:has(dialog[open]) {
 }
 
 @media (max-width: 374px) {
+  .brand__name {
+    white-space: normal;
+  }
+
   .doc-row,
   .doc-cta {
     padding: 14px;
@@ -2409,7 +2395,6 @@ html:has(dialog[open]) {
   .doc-actions,
   .topic-link__arrow,
   .faq-item__chevron,
-  .faq-more-wrap,
   .help-band,
   .toast,
   .skip-link,
@@ -2417,10 +2402,6 @@ html:has(dialog[open]) {
   .page-hero__column,
   .map-modal {
     display: none !important;
-  }
-
-  .faq-grid--collapsible .faq-item {
-    display: block !important;
   }
 
   body,
@@ -2545,8 +2526,4 @@ html:has(dialog[open]) {
 .tag-item a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 #wykaz-miejscowosci details, .doc-row, #jak-zlozyc { scroll-margin-top: 11rem; }
 .map-modal { overflow-y: auto; }
-.map-notice:not([hidden]) { position:absolute; inset:0; z-index:3; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:1rem; padding:1rem; text-align:center; background:var(--surface-stone); }
-.map-notice p { max-width: 42ch; font-size: .92rem; }
 .map-modal__frame-wrap { min-height: 270px; }
-.map-modal__frame-wrap:has(.map-notice:not([hidden])) { height: 270px; }
-.map-modal__iframe[hidden], .map-notice[hidden] { display:none; }
