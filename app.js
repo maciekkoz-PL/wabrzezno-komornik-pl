@@ -546,7 +546,7 @@
     if (index || loading) return;
     loading = true;
     try {
-      const response = await fetch('/assets/szukaj.json?v=4');
+      const response = await fetch('/assets/szukaj.json?v=5');
       if (!response.ok) throw Error();
       index = (await response.json()).map(([title,path,content,district,keywords]) => {
         const name = plain(district ? title.split(' — ')[0] : title);
