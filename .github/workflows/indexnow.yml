@@ -1,10 +1,12 @@
 name: IndexNow
 on:
+  workflow_dispatch:
   push:
     branches: [main]
-    paths: ['**/index.html', 'index.html', '_redirects', '985f07ecbcd87ba09e05c1ed86c09975.txt']
+    paths: ['**/index.html', 'index.html', '_redirects', '985f07ecbcd87ba09e05c1ed86c09975.txt', '.github/workflows/indexnow.yml']
 permissions:
   contents: read
+  checks: read
 jobs:
   notify:
     runs-on: ubuntu-latest
@@ -14,12 +16,13 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Verify published files and notify IndexNow
+      - name: Verify Cloudflare deployment and notify IndexNow
         env:
+          GH_TOKEN: ${{ github.token }}
           BEFORE: ${{ github.event.before }}
         run: |
           python3 - <<'PY'
-          import json, os, re, subprocess, time, urllib.request, urllib.error
+          import json, os, re, subprocess, time, urllib.request
           from pathlib import Path
           host = 'wabrzezno-komornik.pl'
           base = 'https://' + host
@@ -27,16 +30,14 @@ jobs:
           before = os.environ['BEFORE']
           def git(*args):
               return subprocess.check_output(['git', *args], text=True)
-          changed = git('diff','--no-renames','--name-only',before,'HEAD').splitlines()
-          initial = key+'.txt' in changed
+          changed = git('diff','--no-renames','--name-only',before,'HEAD').splitlines() if before else []
+          initial = not before or key+'.txt' in changed or '.github/workflows/indexnow.yml' in changed
           pages = git('ls-files').splitlines() if initial else changed
-          urls, checks = set(), {'/'+key+'.txt': key.encode()}
+          urls = set()
           for p in pages:
               if re.fullmatch(r'(?:[a-z0-9-]+/)*index\.html', p):
                   route = '/'+p[:-10]
                   urls.add(route)
-                  if Path(p).exists():
-                      checks[route] = Path(p).read_bytes()
           def redirects(content):
               return {line for line in content.splitlines() if line.startswith('/')}
           if initial or '_redirects' in changed:
@@ -48,20 +49,22 @@ jobs:
                           urls.add(u)
           if not urls:
               raise SystemExit(0)
-          for attempt in range(24):
-              try:
-                  for path, expected in list(checks.items()):
-                      with urllib.request.urlopen(base+path,timeout=12) as res:
-                          if res.read().strip() != expected.strip():
-                              break
-                      del checks[path]
-                  if not checks:
-                      break
-              except OSError as e:
-                  print(e)
-              time.sleep(15)
-          if checks:
-              raise SystemExit('Deployment not verified: '+str(list(checks)))
+          sha = os.environ['GITHUB_SHA']
+          repo = os.environ['GITHUB_REPOSITORY']
+          for attempt in range(32):
+              runs = json.loads(subprocess.check_output(
+                  ['gh','api',f'repos/{repo}/commits/{sha}/check-runs']))
+              deploy = next((r for r in runs['check_runs']
+                             if r['app']['slug']=='cloudflare-workers-and-pages'
+                             and r['name']=='Workers Builds: wabrzezno-komornik'), None)
+              if deploy and deploy['status']=='completed':
+                  if deploy['conclusion']!='success':
+                      raise SystemExit('Cloudflare deployment failed')
+                  print('Cloudflare verified',sha)
+                  break
+              time.sleep(12)
+          else:
+              raise SystemExit('Cloudflare deployment not confirmed')
           payload = dict(host=host,key=key,urlList=[base+u for u in sorted(urls)])
           req = urllib.request.Request('https://api.indexnow.org/indexnow',json.dumps(payload).encode(),{'Content-Type':'application/json'})
           with urllib.request.urlopen(req,timeout=30) as res:
