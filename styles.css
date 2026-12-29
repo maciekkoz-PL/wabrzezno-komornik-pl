@@ -854,6 +854,7 @@ sup {
 }
 
 /* Classical sunlit travertine column resting flush on top of the Midnight Navy Plinth */
+.page-hero__column,
 .hero__column-wrap {
   position: absolute;
   right: max(var(--gutter), calc(50% - var(--container-max) / 2 + var(--gutter)));
@@ -861,17 +862,9 @@ sup {
   height: 100%;
   z-index: 1;
   pointer-events: none;
-  display: flex;
-  align-items: flex-end;
-}
-
-.hero__column-wrap picture,
-.hero__column-wrap img {
-  height: 100%;
-  width: auto;
-  max-width: none;
-  object-fit: contain;
-  object-position: bottom right;
+  aspect-ratio: 291 / 531;
+  background: url("./assets/hero-opt14-column.jpg") no-repeat right bottom / contain;
+  background-image: image-set(url("./assets/hero-opt14-column.webp") type("image/webp"), url("./assets/hero-opt14-column.jpg") type("image/jpeg"));
 }
 
 /* Full-width Solid Midnight Navy Plinth (#091A2E) */
@@ -1190,26 +1183,6 @@ sup {
   font-size: 0.95rem;
   line-height: 1.55;
   color: var(--ink-secondary);
-}
-
-.page-hero__column {
-  position: absolute;
-  right: max(var(--gutter), calc(50% - var(--container-max) / 2 + var(--gutter)));
-  bottom: 0;
-  height: 100%;
-  z-index: 1;
-  pointer-events: none;
-  display: flex;
-  align-items: flex-end;
-}
-
-.page-hero__column picture,
-.page-hero__column img {
-  height: 100%;
-  width: auto;
-  max-width: none;
-  object-fit: contain;
-  object-position: bottom right;
 }
 
 .breadcrumb {
@@ -2331,17 +2304,10 @@ html:has(dialog[open]) {
   }
 
   .hero__column-wrap {
-    display: flex;
     height: 100%;
     width: 86px;
-  }
-
-  .hero__column-wrap picture,
-  .hero__column-wrap img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: 20% bottom;
+    background-size: cover;
+    background-position: 20% bottom;
   }
 
   .breadcrumb {
@@ -2378,14 +2344,8 @@ html:has(dialog[open]) {
   .page-hero__column {
     height: 100%;
     width: 88px;
-  }
-
-  .page-hero__column picture,
-  .page-hero__column img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: 20% bottom;
+    background-size: cover;
+    background-position: 20% bottom;
   }
 
   .hero__plinth {
