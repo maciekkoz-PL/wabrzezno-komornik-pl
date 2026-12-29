@@ -1,0 +1,71 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['**/index.html', 'index.html', '_redirects', '985f07ecbcd87ba09e05c1ed86c09975.txt']
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify published files and notify IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, time, urllib.request, urllib.error
+          from pathlib import Path
+          host = 'wabrzezno-komornik.pl'
+          base = 'https://' + host
+          key = '985f07ecbcd87ba09e05c1ed86c09975'
+          before = os.environ['BEFORE']
+          def git(*args):
+              return subprocess.check_output(['git', *args], text=True)
+          changed = git('diff','--no-renames','--name-only',before,'HEAD').splitlines()
+          initial = key+'.txt' in changed
+          pages = git('ls-files').splitlines() if initial else changed
+          urls, checks = set(), {'/'+key+'.txt': key.encode()}
+          for p in pages:
+              if re.fullmatch(r'(?:[a-z0-9-]+/)*index\.html', p):
+                  route = '/'+p[:-10]
+                  urls.add(route)
+                  if Path(p).exists():
+                      checks[route] = Path(p).read_bytes()
+          def redirects(content):
+              return {line for line in content.splitlines() if line.startswith('/')}
+          if initial or '_redirects' in changed:
+              old = set() if initial else redirects(git('show',before+':_redirects'))
+              for line in redirects(Path('_redirects').read_text()) ^ old:
+                  src, dst, *_ = line.split()
+                  for u in (src, dst.split('#')[0]):
+                      if re.fullmatch(r'/[a-zA-Z0-9./_-]*',u):
+                          urls.add(u)
+          if not urls:
+              raise SystemExit(0)
+          for attempt in range(24):
+              try:
+                  for path, expected in list(checks.items()):
+                      with urllib.request.urlopen(base+path,timeout=12) as res:
+                          if res.read().strip() != expected.strip():
+                              break
+                      del checks[path]
+                  if not checks:
+                      break
+              except OSError as e:
+                  print(e)
+              time.sleep(15)
+          if checks:
+              raise SystemExit('Deployment not verified: '+str(list(checks)))
+          payload = dict(host=host,key=key,urlList=[base+u for u in sorted(urls)])
+          req = urllib.request.Request('https://api.indexnow.org/indexnow',json.dumps(payload).encode(),{'Content-Type':'application/json'})
+          with urllib.request.urlopen(req,timeout=30) as res:
+              print('IndexNow',res.status,payload['urlList'])
+              if res.status not in (200,202):
+                  raise SystemExit(1)
+          PY
